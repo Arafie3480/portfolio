@@ -23,7 +23,8 @@
   --radius:18px;
 }
 
-@font-face{font-family:"LatinDigits";src:local("Segoe UI"),local("Roboto"),local("Helvetica Neue"),local("Arial"),local("Noto Sans");unicode-range:U+30-39}
+@font-face{font-family:"LatinDigits";src:url("assets/fonts/latin/LatinDigits-Regular.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+30-39}
+@font-face{font-family:"LatinDigits";src:url("assets/fonts/latin/LatinDigits-Bold.woff2") format("woff2");font-style:normal;font-weight:700;font-display:swap;unicode-range:U+30-39}
 html[lang="en"]{--font:"LatinDigits","IRANSansX",Tahoma,Arial,sans-serif}
 
 *{box-sizing:border-box}
@@ -169,15 +170,37 @@ html[lang="en"] .case-dialog h2{letter-spacing:-.04em}
   margin-top:22px;
   padding:28px;
   display:grid;
-  grid-template-columns:minmax(220px,.7fr) minmax(0,1.3fr);
-  gap:24px;
+  grid-template-columns:minmax(200px,.58fr) minmax(0,1.42fr);
+  gap:24px 32px;
   align-items:center;
   background:var(--paper-2);
   box-shadow:none;
 }
-.case-note h3{margin:0}
-.case-note ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}
-.case-note li{padding-top:10px;border-top:1px solid rgba(20,33,31,.12)}
+.case-note-copy{min-width:0}
+.case-note .case-tag{margin:0 0 8px;color:var(--tag)}
+.case-note h3{margin:0;max-width:16ch}
+html[lang="en"] .case-note h3{max-width:none}
+.case-note ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;counter-reset:case-question}
+.case-note li{
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr);
+  gap:10px;
+  align-items:start;
+  padding-top:10px;
+  border-top:1px solid rgba(20,33,31,.12);
+  counter-increment:case-question;
+  font-size:15px;
+  line-height:1.7;
+  text-wrap:pretty;
+}
+.case-note li::before{
+  content:counter(case-question, decimal-leading-zero);
+  color:var(--saffron);
+  font-weight:700;
+  font-size:13px;
+  line-height:1.7;
+  font-variant-numeric:tabular-nums;
+}
 .case-points,.case-facts{margin:14px 0 0;padding:0;list-style:none;color:var(--ink)}
 .case-points li,.case-facts li{padding:8px 0;border-top:1px solid var(--line)}
 .case-body .text-btn{margin-top:18px;align-self:flex-start}

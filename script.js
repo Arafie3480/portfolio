@@ -351,5 +351,43 @@ if ("IntersectionObserver" in window) {
   sections.forEach((section) => observer.observe(section));
 }
 
+function setupMotion() {
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const progress = document.querySelector(".scroll-progress span");
+  const header = document.querySelector(".site-header");
+
+  const updateChrome = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    const ratio = max > 0 ? window.scrollY / max : 0;
+    if (progress) progress.style.transform = `scaleX(${Math.min(1, Math.max(0, ratio))})`;
+    header.classList.toggle("is-scrolled", window.scrollY > 12);
+  };
+  updateChrome();
+  window.addEventListener("scroll", updateChrome, { passive: true });
+
+  if (reduce) return;
+  document.documentElement.classList.add("js-motion");
+  const items = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window)) {
+    items.forEach((item) => item.classList.add("is-in"));
+    return;
+  }
+  const reveal = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-in");
+        reveal.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.16, rootMargin: "0px 0px -8% 0px" }
+  );
+  items.forEach((item, index) => {
+    item.style.setProperty("--reveal-delay", `${Math.min(index % 4, 3) * 70}ms`);
+    reveal.observe(item);
+  });
+}
+
 assertSafeLinks();
 applyLanguage(lang);
+setupMotion();

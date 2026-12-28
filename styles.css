@@ -151,7 +151,8 @@ html[lang="en"] .case-dialog h2{letter-spacing:-.04em}
 }
 .case-feature .device,
 .case-feature .device-open{height:100%}
-.case-feature .device img{height:100%;aspect-ratio:auto;min-height:320px}
+.case-feature .device{background:#0c1719}
+.case-feature .device img{height:100%;aspect-ratio:auto;min-height:320px;object-fit:contain;object-position:center top;background:#0c1719}
 .case-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .case-card-wide{
   display:grid;
@@ -159,7 +160,7 @@ html[lang="en"] .case-dialog h2{letter-spacing:-.04em}
   margin-top:22px;
 }
 .case-body{padding:24px;display:flex;flex-direction:column;justify-content:center}
-.case-index{margin:0 0 8px;color:var(--saffron);font-weight:700}
+.case-index{margin:0 0 10px;color:var(--saffron);font-size:28px;line-height:1;letter-spacing:-.04em;font-weight:700}
 .device-open{display:block;width:100%;padding:0;border:0;background:transparent}
 .case-tag{margin:0 0 8px;color:var(--tag);font-size:13px;font-weight:600}
 .case-body h3,.case-note h3{margin:0 0 8px;font-size:clamp(24px,3vw,34px);line-height:1.25}
@@ -177,8 +178,9 @@ html[lang="en"] .case-dialog h2{letter-spacing:-.04em}
 .case-note h3{margin:0}
 .case-note ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}
 .case-note li{padding-top:10px;border-top:1px solid rgba(20,33,31,.12)}
-.case-points{margin:14px 0 0;padding:0;list-style:none;color:var(--ink)}
-.case-points li{padding:8px 0;border-top:1px solid var(--line)}
+.case-points,.case-facts{margin:14px 0 0;padding:0;list-style:none;color:var(--ink)}
+.case-points li,.case-facts li{padding:8px 0;border-top:1px solid var(--line)}
+.case-body .text-btn{margin-top:18px;align-self:flex-start}
 
 .device{background:var(--dark);min-height:0}
 .device img{width:100%;height:100%;aspect-ratio:16/10;object-fit:cover;object-position:top center}

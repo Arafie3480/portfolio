@@ -134,11 +134,17 @@ html[lang="en"] .hero h1{max-width:12ch;font-size:clamp(40px,6.2vw,76px)}
 }
 
 html.js-motion .reveal{
-  transform:translateY(14px);
-  transition:transform .45s ease;
+  opacity:0;
+  transform:translateY(22px);
+  transition:opacity .55s ease, transform .55s ease;
   transition-delay:var(--reveal-delay, 0ms);
 }
-html.js-motion .reveal.is-in{transform:none}
+html.js-motion .reveal.is-in{opacity:1;transform:none}
+.hero-gallery button{transition:transform .25s ease, box-shadow .25s ease}
+.hero-gallery button:hover,
+.hero-gallery button:focus-visible{transform:translateY(-3px);box-shadow:0 16px 28px rgba(0,0,0,.28)}
+.service-preview[data-case="next"] img{object-position:100% 42%}
+.case-feature{border-inline-start:4px solid var(--saffron)}
 .hero :focus-visible,
 .closing :focus-visible,
 .site-header :focus-visible{outline-color:var(--saffron)}
@@ -238,5 +244,7 @@ html[dir="ltr"] .closing-note{line-height:1.7}
   .case-dialog[open],
   html.js-motion .hero-copy,
   html.js-motion .hero-gallery button{animation:none}
-  html.js-motion .reveal{transform:none}
+  html.js-motion .reveal{opacity:1;transform:none}
+  .hero-gallery button:hover,
+  .hero-gallery button:focus-visible{transform:none}
 }

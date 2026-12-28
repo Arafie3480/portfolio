@@ -31,12 +31,12 @@ const cases = {
       en: "The institute needed an RTL site that introduced the service quickly and showed the collaboration path as its own sequence."
     },
     decision: {
-      fa: "خانه روی معرفی و اقدام اصلی ماند. مسیر همکاری صفحه جدا شد و سه گزینه نخبگان، شرکت‌ها، و استادان را کنار هم نشان داد.",
-      en: "The home page stayed on the introduction and the main action. The collaboration path moved to its own page with three options: distinguished clients, companies, and faculty."
+      fa: "معرفی و اقدام اصلی در خانه ماند. همان خانه سه مسیر نخبگان، شرکت‌ها و استادان را نشان می‌دهد و صفحه مسیر همکاری این گزینه‌ها را جدا ادامه می‌دهد.",
+      en: "The introduction and main action stayed on the home page. That page also shows three paths: distinguished clients, companies, and faculty. The collaboration-path page continues those options separately."
     },
     outcome: {
-      fa: "خانه خدماتی و صفحه مسیر همکاری با سه گزینه مشخص تحویل شد.",
-      en: "The service home and a collaboration-path page with three clear options were delivered."
+      fa: "خانه خدماتی با سه مسیر همکاری، و صفحه جدا برای ادامه همان مسیر، تحویل شد.",
+      en: "A service home with three collaboration paths, plus a separate page that continues the same path, was delivered."
     },
     tech: { fa: "وبزی، رابط فارسی راست‌چین", en: "Webzi, RTL Persian interface" }
   },
@@ -61,8 +61,8 @@ const cases = {
       en: "When the output needs a custom structure, a stock theme does not hold the main message, Persian navigation, and a separate action."
     },
     decision: {
-      fa: "هیرو روی یک پیام اصلی ماند. اعلام آمادگی و معرفی مؤسسه دو اقدام جدا شدند. منو فارسی و راست‌چین ماند.",
-      en: "The hero stayed on one main message. Readiness and the institute introduction became two separate actions. Navigation stayed Persian and RTL."
+      fa: "هیرو روی یک پیام اصلی ماند. «اعلام آمادگی» و «بیشتر بدانید» دو اقدام جدا شدند. منو فارسی و راست‌چین ماند.",
+      en: "The hero stayed on one main message. “Announce readiness” and “Learn more” became two separate actions. Navigation stayed Persian and RTL."
     },
     outcome: {
       fa: "پیش‌نمایش رابط فارسی با یک پیام اصلی و دو اقدام جدا آماده شد. این نمونه جدا از سایت خدماتی تحویلی است.",
@@ -384,7 +384,9 @@ function setupMotion() {
   );
   items.forEach((item, index) => {
     item.style.setProperty("--reveal-delay", `${Math.min(index % 4, 3) * 50}ms`);
-    reveal.observe(item);
+    const rect = item.getBoundingClientRect();
+    if (rect.top < window.innerHeight && rect.bottom > 80) item.classList.add("is-in");
+    else reveal.observe(item);
   });
   window.setTimeout(() => {
     items.forEach((item) => {

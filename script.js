@@ -35,14 +35,14 @@ const cases = {
       en: "The home page stayed on the introduction and the main action. The collaboration path moved to its own page with three options: distinguished clients, companies, and faculty."
     },
     outcome: {
-      fa: "خانه و مسیر همکاری بدون نام، دامنه، و راه تماس کارفرما نمایش داده شده است.",
-      en: "The home page and collaboration path are shown without the client name, domain, or contact details."
+      fa: "خانه خدماتی و صفحه مسیر همکاری با سه گزینه مشخص تحویل شد.",
+      en: "The service home and a collaboration-path page with three clear options were delivered."
     },
     tech: { fa: "وبزی، رابط فارسی راست‌چین", en: "Webzi, RTL Persian interface" }
   },
   next: {
     tag: { fa: "محصول وب سفارشی · نمایش ناشناس", en: "Custom web product · anonymous view" },
-    title: { fa: "پیش‌نمایش رابط اختصاصی", en: "Custom interface preview" },
+    title: { fa: "رابط اختصاصی Next.js", en: "Custom Next.js interface" },
     shots: [
       {
         src: "assets/work/institute-next-home.jpg?v=24",
@@ -65,8 +65,8 @@ const cases = {
       en: "The hero stayed on one main message. Readiness and the institute introduction became two separate actions. Navigation stayed Persian and RTL."
     },
     outcome: {
-      fa: "پیش‌نمایش رابط دیده می‌شود. این نمونه جدا از سایت خدماتی تحویلی است و راه تماس کارفرما در آن نیست.",
-      en: "The interface preview is visible. This sample is separate from the delivered service site, and the client contact path is not included."
+      fa: "پیش‌نمایش رابط فارسی با یک پیام اصلی و دو اقدام جدا آماده شد. این نمونه جدا از سایت خدماتی تحویلی است.",
+      en: "A Persian interface preview with one main message and two separate actions was prepared. This sample is separate from the delivered service site."
     },
     tech: { fa: "Next.js، رابط فارسی راست‌چین", en: "Next.js, RTL Persian interface" }
   },
@@ -102,8 +102,8 @@ const cases = {
       en: "A fictional Simorgh Air brand, a photographic hero, and a search form sit on the home page. Destinations follow as cards with a starting price and a view action."
     },
     outcome: {
-      fa: "دموی زنده برای دیدن رابط، جست‌وجو، و کارت مقصدها در دسترس است.",
-      en: "A live demo is available for viewing the interface, search, and destination cards."
+      fa: "دموی زنده با جست‌وجوی پرواز و کارت مقصدها برای باز کردن آماده است.",
+      en: "A live demo with flight search and destination cards is ready to open."
     },
     tech: { fa: "HTML، CSS، JavaScript، رابط وب فارسی", en: "HTML, CSS, JavaScript, Persian web interface" },
     demo: true
@@ -133,8 +133,8 @@ const cases = {
       en: "The menu, current bill, and open orders sit in three columns. Cash, card, and credit totals stay at the top so the day is visible before an order is saved."
     },
     outcome: {
-      fa: "نرم‌افزار در حال اجرا ثبت قلم، نوع پرداخت، مشتری، و خلاصه مالی را نشان می‌دهد.",
-      en: "The running software shows item entry, payment type, customer, and the financial summary."
+      fa: "صندوق در یک صفحه سفارش، نوع پرداخت، مشتری، و خلاصه مالی روزانه را ثبت و نشان می‌دهد.",
+      en: "The counter records orders, payment type, customer, and the daily financial summary on one screen."
     },
     tech: { fa: "پایتون، Tkinter، پایگاه داده محلی", en: "Python, Tkinter, local database" }
   }
@@ -380,12 +380,21 @@ function setupMotion() {
         reveal.unobserve(entry.target);
       });
     },
-    { threshold: 0.16, rootMargin: "0px 0px -8% 0px" }
+    { threshold: 0.08, rootMargin: "0px 0px -4% 0px" }
   );
   items.forEach((item, index) => {
-    item.style.setProperty("--reveal-delay", `${Math.min(index % 4, 3) * 70}ms`);
+    item.style.setProperty("--reveal-delay", `${Math.min(index % 4, 3) * 50}ms`);
     reveal.observe(item);
   });
+  window.setTimeout(() => {
+    items.forEach((item) => {
+      const rect = item.getBoundingClientRect();
+      if (rect.bottom > 0 && rect.top < window.innerHeight) item.classList.add("is-in");
+    });
+  }, 1800);
+  window.setTimeout(() => {
+    items.forEach((item) => item.classList.add("is-in"));
+  }, 5000);
 }
 
 assertSafeLinks();

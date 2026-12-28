@@ -58,8 +58,9 @@
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preload" href="assets/fonts/iransansx/IRANSansXFaNum-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="assets/fonts/iransansx/IRANSansXFaNum-Bold.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="styles.css?v=28" />
-    <link rel="stylesheet" href="designs.css?v=28" />
+    <link rel="preload" href="assets/work/institute-home.jpg?v=24" as="image" />
+    <link rel="stylesheet" href="styles.css?v=32" />
+    <link rel="stylesheet" href="designs.css?v=32" />
     <script>
       try {
         if (localStorage.getItem("portfolio-lang") === "en") {
@@ -68,7 +69,7 @@
         }
       } catch (error) {}
     </script>
-    <script src="script.js?v=28" defer></script>
+    <script src="script.js?v=32" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -169,7 +170,7 @@
         </div>
         <div class="container hero-strip" aria-label="پیش‌نمایش کارها" data-fa-aria="پیش‌نمایش کارها" data-en-aria="Work preview">
           <button type="button" data-case="institute">
-            <img src="assets/work/institute-home.jpg?v=24" width="1600" height="900" alt="صفحه خانه سایت مؤسسه، نمایش ناشناس" data-fa-alt="صفحه خانه سایت مؤسسه، نمایش ناشناس" data-en-alt="Anonymous home screen of the institute website" />
+            <img src="assets/work/institute-home.jpg?v=24" width="1600" height="900" alt="صفحه خانه سایت مؤسسه، نمایش ناشناس" data-fa-alt="صفحه خانه سایت مؤسسه، نمایش ناشناس" data-en-alt="Anonymous home screen of the institute website" fetchpriority="high" decoding="async" />
             <span data-fa="سایت مؤسسه" data-en="Institute site">سایت مؤسسه</span>
           </button>
           <button type="button" data-case="simorgh">
@@ -211,9 +212,9 @@
               <p data-fa="معرفی خدمت، مسیر اقدام، و نسخه موبایل؛ با تحویلی که تیم بتواند بعداً متن و صفحه را ویرایش کند." data-en="Service pages, a clear next step, and a mobile layout, handed over so the team can edit the copy and pages later.">معرفی خدمت، مسیر اقدام، و نسخه موبایل؛ با تحویلی که تیم بتواند بعداً متن و صفحه را ویرایش کند.</p>
               <button class="text-btn" type="button" data-case="institute" data-fa="دیدن نمونه سایت" data-en="View the website sample">دیدن نمونه سایت</button>
             </div>
-            <figure class="service-preview">
+            <button class="service-preview" type="button" data-case="institute" aria-label="دیدن نمونه سایت" data-fa-aria="دیدن نمونه سایت" data-en-aria="View the website sample">
               <img src="assets/work/institute-home.jpg?v=24" width="1600" height="900" alt="" loading="lazy" decoding="async" />
-            </figure>
+            </button>
           </article>
           <article class="service-item">
             <span class="service-index" lang="en" dir="ltr">02</span>
@@ -222,9 +223,9 @@
               <p data-fa="رابط فارسی با Next.js، وقتی ساختار اختصاصی لازم است و قالب آماده کافی نیست." data-en="A Persian interface in Next.js, when the product needs a custom structure and a stock theme is not enough.">رابط فارسی با Next.js، وقتی ساختار اختصاصی لازم است و قالب آماده کافی نیست.</p>
               <button class="text-btn" type="button" data-case="next" data-fa="دیدن پیش‌نمایش رابط" data-en="View the interface preview">دیدن پیش‌نمایش رابط</button>
             </div>
-            <figure class="service-preview">
+            <button class="service-preview" type="button" data-case="next" aria-label="دیدن پیش‌نمایش رابط" data-fa-aria="دیدن پیش‌نمایش رابط" data-en-aria="View the interface preview">
               <img src="assets/work/institute-next-home.jpg?v=24" width="1600" height="900" alt="" loading="lazy" decoding="async" />
-            </figure>
+            </button>
           </article>
           <article class="service-item">
             <span class="service-index" lang="en" dir="ltr">03</span>
@@ -233,17 +234,17 @@
               <p data-fa="ابزار دسکتاپ برای ثبت سفارش، پیگیری نسیه، و خلاصه مالی روزانه؛ ساخته‌شده برای کار تکراری تیم." data-en="Desktop tools for orders, credit sales, and a daily financial summary, built for the team's repeated work.">ابزار دسکتاپ برای ثبت سفارش، پیگیری نسیه، و خلاصه مالی روزانه؛ ساخته‌شده برای کار تکراری تیم.</p>
               <button class="text-btn" type="button" data-case="cafe" data-fa="دیدن نمونه نرم‌افزار" data-en="View the software sample">دیدن نمونه نرم‌افزار</button>
             </div>
-            <figure class="service-preview service-preview-app">
+            <button class="service-preview service-preview-app" type="button" data-case="cafe" aria-label="دیدن نمونه نرم‌افزار" data-fa-aria="دیدن نمونه نرم‌افزار" data-en-aria="View the software sample">
               <img src="assets/work/cafe-zero-main.jpg?v=24" width="1276" height="771" alt="" loading="lazy" decoding="async" />
-            </figure>
+            </button>
           </article>
         </div>
         </div>
       </section>
 
-      <section class="work reveal" id="work" aria-labelledby="work-title">
+      <section class="work" id="work" aria-labelledby="work-title">
         <div class="container">
-        <div class="section-head">
+        <div class="section-head reveal">
           <p class="kicker"><span data-fa="کارهای منتخب" data-en="Selected work">کارهای منتخب</span> <span class="kicker-rule" aria-hidden="true"></span> <span lang="en" dir="ltr">03</span></p>
           <h2 id="work-title" data-fa="چهار نمونه، با جزئیات تحویل" data-en="Four samples, with delivery detail">چهار نمونه، با جزئیات تحویل</h2>
           <p class="section-note" data-fa="کار کارفرما فقط با اسکرین ناشناس آمده است؛ بدون نام، دامنه و راه تماس. دموی سیمرغ ایر برند ساختگی دارد و قابل مشاهده است." data-en="Client work appears only as anonymized screens: no names, domains, or contact details. The Simorgh Air demo uses a fictional brand and can be opened.">کار کارفرما فقط با اسکرین ناشناس آمده است؛ بدون نام، دامنه و راه تماس. دموی سیمرغ ایر برند ساختگی دارد و قابل مشاهده است.</p>
@@ -253,7 +254,9 @@
           <article class="case-card reveal" id="case-institute">
             <div class="device">
               <div class="device-bar" aria-hidden="true"><span></span><span></span><span></span></div>
-              <img src="assets/work/institute-home.jpg?v=24" width="1600" height="900" alt="صفحه خانه سایت مؤسسه فارسی، نمایش ناشناس" data-fa-alt="صفحه خانه سایت مؤسسه فارسی، نمایش ناشناس" data-en-alt="Anonymous home screen of a Persian institute website" loading="lazy" decoding="async" />
+              <button class="device-open" type="button" data-case="institute" aria-label="باز کردن جزئیات سایت مؤسسه فارسی" data-fa-aria="باز کردن جزئیات سایت مؤسسه فارسی" data-en-aria="Open details for the Persian institute website">
+                <img src="assets/work/institute-home.jpg?v=24" width="1600" height="900" alt="صفحه خانه سایت مؤسسه فارسی، نمایش ناشناس" data-fa-alt="صفحه خانه سایت مؤسسه فارسی، نمایش ناشناس" data-en-alt="Anonymous home screen of a Persian institute website" loading="lazy" decoding="async" />
+              </button>
             </div>
             <div class="case-body">
               <p class="case-tag" data-fa="پروژه کارفرما · نمایش ناشناس" data-en="Client project · anonymous view">پروژه کارفرما · نمایش ناشناس</p>
@@ -266,7 +269,9 @@
           <article class="case-card reveal" id="case-simorgh">
             <div class="device">
               <div class="device-bar" aria-hidden="true"><span></span><span></span><span></span></div>
-              <img src="assets/work/simorgh-home.jpg?v=24" width="1600" height="900" alt="صفحه خانه دموی سیمرغ ایر" data-fa-alt="صفحه خانه دموی سیمرغ ایر" data-en-alt="Simorgh Air demo home screen" loading="lazy" decoding="async" />
+              <button class="device-open" type="button" data-case="simorgh" aria-label="باز کردن جزئیات سیمرغ ایر" data-fa-aria="باز کردن جزئیات سیمرغ ایر" data-en-aria="Open details for Simorgh Air">
+                <img src="assets/work/simorgh-home.jpg?v=24" width="1600" height="900" alt="صفحه خانه دموی سیمرغ ایر" data-fa-alt="صفحه خانه دموی سیمرغ ایر" data-en-alt="Simorgh Air demo home screen" loading="lazy" decoding="async" />
+              </button>
             </div>
             <div class="case-body">
               <p class="case-tag" data-fa="دموی نمایشی · برند ساختگی" data-en="Showcase demo · fictional brand">دموی نمایشی · برند ساختگی</p>
@@ -279,11 +284,13 @@
           <article class="case-card reveal" id="case-next">
             <div class="device">
               <div class="device-bar" aria-hidden="true"><span></span><span></span><span></span></div>
-              <img src="assets/work/institute-next-home.jpg?v=24" width="1600" height="900" alt="پیش‌نمایش Next.js سایت مؤسسه، نمایش ناشناس" data-fa-alt="پیش‌نمایش Next.js سایت مؤسسه، نمایش ناشناس" data-en-alt="Anonymous Next.js preview of the institute website" loading="lazy" decoding="async" />
+              <button class="device-open" type="button" data-case="next" aria-label="باز کردن جزئیات رابط اختصاصی Next.js" data-fa-aria="باز کردن جزئیات رابط اختصاصی Next.js" data-en-aria="Open details for the custom Next.js interface">
+                <img src="assets/work/institute-next-home.jpg?v=24" width="1600" height="900" alt="پیش‌نمایش Next.js سایت مؤسسه، نمایش ناشناس" data-fa-alt="پیش‌نمایش Next.js سایت مؤسسه، نمایش ناشناس" data-en-alt="Anonymous Next.js preview of the institute website" loading="lazy" decoding="async" />
+              </button>
             </div>
             <div class="case-body">
               <p class="case-tag" data-fa="محصول وب سفارشی · نمایش ناشناس" data-en="Custom web product · anonymous view">محصول وب سفارشی · نمایش ناشناس</p>
-              <h3 data-fa="پیش‌نمایش رابط اختصاصی" data-en="Custom interface preview">پیش‌نمایش رابط اختصاصی</h3>
+              <h3 data-fa="رابط اختصاصی Next.js" data-en="Custom Next.js interface">رابط اختصاصی Next.js</h3>
               <p data-fa="رابط فارسی اختصاصی مؤسسه؛ جدا از نسخه تحویلی سایت خدماتی." data-en="A custom Persian institute interface, separate from the delivered service website.">رابط فارسی اختصاصی مؤسسه؛ جدا از نسخه تحویلی سایت خدماتی.</p>
               <button class="text-btn" type="button" data-case="next" data-fa="باز کردن جزئیات" data-en="Open details">باز کردن جزئیات</button>
             </div>
@@ -303,7 +310,9 @@
           <article class="case-card case-card-wide reveal" id="case-cafe">
             <div class="device device-app">
               <div class="device-bar device-bar-app" aria-hidden="true"><span></span><span data-fa="نرم‌افزار دسکتاپ" data-en="Desktop software">نرم‌افزار دسکتاپ</span></div>
-              <img src="assets/work/cafe-zero-main.jpg?v=24" width="1276" height="771" alt="اجرای نرم‌افزار کافه صفر" data-fa-alt="اجرای نرم‌افزار کافه صفر" data-en-alt="Cafe Zero desktop software in use" loading="lazy" decoding="async" />
+              <button class="device-open" type="button" data-case="cafe" aria-label="باز کردن جزئیات کافه صفر" data-fa-aria="باز کردن جزئیات کافه صفر" data-en-aria="Open details for Cafe Zero">
+                <img src="assets/work/cafe-zero-main.jpg?v=24" width="1276" height="771" alt="اجرای نرم‌افزار کافه صفر" data-fa-alt="اجرای نرم‌افزار کافه صفر" data-en-alt="Cafe Zero desktop software in use" loading="lazy" decoding="async" />
+              </button>
             </div>
             <div class="case-body">
               <p class="case-tag" data-fa="نرم‌افزار اختصاصی" data-en="Custom software">نرم‌افزار اختصاصی</p>
@@ -393,7 +402,7 @@
         <button class="dialog-close" type="submit" data-fa-aria="بستن جزئیات" data-en-aria="Close details" aria-label="بستن جزئیات">×</button>
       </form>
       <p class="case-tag" id="dialog-tag"></p>
-      <h2 id="dialog-title"></h2>
+      <h2 id="dialog-title" data-fa="جزئیات نمونه" data-en="Sample details">جزئیات نمونه</h2>
       <div class="dialog-shots" id="dialog-shots"></div>
       <dl class="dialog-fields">
         <div>
@@ -421,6 +430,24 @@
         <a id="dialog-demo-link" href="https://arafie3480.github.io/Simorgh-Air/" rel="noopener noreferrer" target="_blank" data-fa="مشاهده دموی سیمرغ ایر" data-en="View the Simorgh Air demo">مشاهده دموی سیمرغ ایر</a>
       </p>
     </dialog>
+    <script>
+      try {
+        if (localStorage.getItem("portfolio-lang") === "en") {
+          document.querySelectorAll("[data-fa][data-en]").forEach((node) => {
+            if (node.matches("title, meta")) return;
+            node.textContent = node.dataset.en;
+          });
+          document.querySelectorAll("[data-fa-aria][data-en-aria]").forEach((node) => {
+            node.setAttribute("aria-label", node.dataset.enAria);
+          });
+          document.querySelectorAll("[data-fa-alt][data-en-alt]").forEach((node) => {
+            node.setAttribute("alt", node.dataset.enAlt);
+          });
+          const title = document.querySelector("title");
+          if (title) document.title = title.dataset.en;
+        }
+      } catch (error) {}
+    </script>
     <noscript>
       <p class="noscript-note">برای دیدن جزئیات نمونه‌ها و تغییر زبان، جاوااسکریپت لازم است. متن اصلی صفحه بدون آن هم خوانده می‌شود.</p>
     </noscript>

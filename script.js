@@ -1,82 +1,142 @@
 const KARLANCER = "https://www.karlancer.com/profile/1231657";
 const SIMORGH_DEMO = "https://arafie3480.github.io/Simorgh-Air/";
+const ALLOWED_EXTERNAL = new Set([KARLANCER, SIMORGH_DEMO]);
 
 const cases = {
   institute: {
     tag: { fa: "پروژه کارفرما · نمایش ناشناس", en: "Client project · anonymous view" },
     title: { fa: "سایت مؤسسه فارسی", en: "Persian institute website" },
     shots: [
-      { src: "assets/work/institute-home.jpg", fa: "خانه سایت خدماتی", en: "Service-site home" },
-      { src: "assets/work/institute-path.jpg", fa: "مسیر همکاری", en: "Collaboration path" },
-      { src: "assets/work/institute-next-home.jpg", fa: "پیش‌نمایش Next.js", en: "Next.js preview" }
+      {
+        src: "assets/work/institute-home.jpg?v=24",
+        width: 1600,
+        height: 900,
+        fa: "خانه سایت خدماتی؛ معرفی مؤسسه و سه مسیر همکاری",
+        en: "Service-site home: institute introduction and three collaboration paths"
+      },
+      {
+        src: "assets/work/institute-path.jpg?v=24",
+        width: 1600,
+        height: 340,
+        fa: "صفحه مسیر همکاری با سه گزینه مشخص",
+        en: "Collaboration-path page with three clear options"
+      }
     ],
     role: {
-      fa: "طراحی رابط فارسی، پیاده‌سازی سایت خدماتی، و تحویل پروژه کارلنسر.",
-      en: "Persian interface design, service-site implementation, and Karlancer project delivery."
+      fa: "طراحی رابط فارسی، پیاده‌سازی سایت خدماتی، و تحویل برای استفاده بعد از انتشار.",
+      en: "Persian interface design, service-site implementation, and a handoff meant to stay usable after launch."
     },
     problem: {
-      fa: "مؤسسه به سایتی راست‌چین نیاز داشت که خدمات را روشن کند و مسیر همکاری را از صفحه خانه جدا نشان دهد.",
-      en: "The institute needed an RTL site that explained its services and showed a collaboration path apart from the home page."
+      fa: "مؤسسه به سایتی راست‌چین نیاز داشت که خدمت را سریع معرفی کند و مسیر همکاری را جدا و مرحله‌به‌مرحله نشان دهد.",
+      en: "The institute needed an RTL site that introduced the service quickly and showed the collaboration path as its own sequence."
     },
     decision: {
-      fa: "خانه روی معرفی و اقدام اصلی متمرکز شد. مسیر همکاری در صفحه جدا با مراحل مشخص آمد. پیش‌نمایش Next.js رابط اختصاصی را نشان می‌دهد.",
-      en: "The home page stayed focused on the offer and the main action. The collaboration path moved to its own page with clear steps. A Next.js preview shows the custom interface."
+      fa: "خانه روی معرفی و اقدام اصلی ماند. مسیر همکاری صفحه جدا شد و سه گزینه نخبگان، شرکت‌ها، و استادان را کنار هم نشان داد.",
+      en: "The home page stayed on the introduction and the main action. The collaboration path moved to its own page with three options: distinguished clients, companies, and faculty."
     },
     outcome: {
-      fa: "خانه و مسیر همکاری به‌صورت ناشناس دیده می‌شود. صفحه تماس کارفرما در نمونه‌کار نیامده است.",
-      en: "Home and the collaboration path are shown anonymously. The client contact page is not included."
+      fa: "خانه و مسیر همکاری بدون نام، دامنه، و راه تماس کارفرما نمایش داده شده است.",
+      en: "The home page and collaboration path are shown without the client name, domain, or contact details."
     },
-    tech: { fa: "وبزی، رابط فارسی راست‌چین، پیش‌نمایش Next.js", en: "Webzi, RTL Persian interface, Next.js preview" }
+    tech: { fa: "وبزی، رابط فارسی راست‌چین", en: "Webzi, RTL Persian interface" }
+  },
+  next: {
+    tag: { fa: "محصول وب سفارشی · نمایش ناشناس", en: "Custom web product · anonymous view" },
+    title: { fa: "پیش‌نمایش رابط اختصاصی", en: "Custom interface preview" },
+    shots: [
+      {
+        src: "assets/work/institute-next-home.jpg?v=24",
+        width: 1600,
+        height: 900,
+        fa: "هیرو پیش‌نمایش؛ پیام اصلی و دو اقدام جدا",
+        en: "Preview hero: one main message and two separate actions"
+      }
+    ],
+    role: {
+      fa: "طراحی و پیش‌نمایش رابط فارسی اختصاصی با Next.js.",
+      en: "Design and preview of a custom Persian interface in Next.js."
+    },
+    problem: {
+      fa: "وقتی خروجی باید ساختار اختصاصی داشته باشد، قالب آماده جای پیام اصلی، منوی فارسی، و اقدام جدا را نمی‌دهد.",
+      en: "When the output needs a custom structure, a stock theme does not hold the main message, Persian navigation, and a separate action."
+    },
+    decision: {
+      fa: "هیرو روی یک پیام اصلی ماند. اعلام آمادگی و معرفی مؤسسه دو اقدام جدا شدند. منو فارسی و راست‌چین ماند.",
+      en: "The hero stayed on one main message. Readiness and the institute introduction became two separate actions. Navigation stayed Persian and RTL."
+    },
+    outcome: {
+      fa: "پیش‌نمایش رابط دیده می‌شود. این نمونه جدا از سایت خدماتی تحویلی است و راه تماس کارفرما در آن نیست.",
+      en: "The interface preview is visible. This sample is separate from the delivered service site, and the client contact path is not included."
+    },
+    tech: { fa: "Next.js، رابط فارسی راست‌چین", en: "Next.js, RTL Persian interface" }
   },
   simorgh: {
-    tag: { fa: "دموی نمایشی", en: "Showcase demo" },
+    tag: { fa: "دموی نمایشی · برند ساختگی", en: "Showcase demo · fictional brand" },
     title: { fa: "سیمرغ ایر", en: "Simorgh Air" },
     shots: [
-      { src: "assets/work/simorgh-home.jpg", fa: "خانه دمو", en: "Demo home" },
-      { src: "assets/work/simorgh-destinations.jpg", fa: "مقصدهای محبوب", en: "Popular destinations" }
+      {
+        src: "assets/work/simorgh-home.jpg?v=24",
+        width: 1600,
+        height: 900,
+        fa: "خانه دمو؛ پیام سفر و فرم جست‌وجوی پرواز",
+        en: "Demo home: travel message and flight search form"
+      },
+      {
+        src: "assets/work/simorgh-destinations.jpg?v=24",
+        width: 1600,
+        height: 900,
+        fa: "مقصدهای محبوب با قیمت شروع و اقدام مشاهده",
+        en: "Popular destinations with a starting price and a view action"
+      }
     ],
     role: {
       fa: "طراحی و پیاده‌سازی رابط فارسی یک دموی مستقل.",
       en: "Design and implementation of a Persian interface for an independent demo."
     },
     problem: {
-      fa: "لازم بود یک تجربه رزرو و معرفی مقصد، با خوانایی فارسی و مسیر جست‌وجوی روشن، بدون استفاده از برند واقعی نمایش داده شود.",
-      en: "The demo needed a Persian booking and destination experience with clear search, without using a real airline brand."
+      fa: "لازم بود رزرو و معرفی مقصد با متن فارسی خوانا و جست‌وجوی مشخص دیده شود، بدون استفاده از برند هواپیمایی واقعی.",
+      en: "Booking and destinations needed readable Persian copy and a clear search, without using a real airline brand."
     },
     decision: {
-      fa: "برند ساختگی سیمرغ ایر، هیرو تصویری، و فرم جست‌وجوی پرواز در همان صفحه خانه.",
-      en: "A fictional Simorgh Air brand, a photographic hero, and a flight search form on the home page."
+      fa: "برند ساختگی سیمرغ ایر، تصویر هیرو، و فرم جست‌وجو در خانه آمد. مقصدها با کارت، قیمت شروع، و اقدام مشاهده در ادامه مسیر قرار گرفت.",
+      en: "A fictional Simorgh Air brand, a photographic hero, and a search form sit on the home page. Destinations follow as cards with a starting price and a view action."
     },
     outcome: {
-      fa: "دموی زنده برای مشاهده رابط در دسترس است.",
-      en: "A live demo is available for viewing the interface."
+      fa: "دموی زنده برای دیدن رابط، جست‌وجو، و کارت مقصدها در دسترس است.",
+      en: "A live demo is available for viewing the interface, search, and destination cards."
     },
-    tech: { fa: "رابط وب فارسی، HTML، CSS، JavaScript", en: "Persian web interface, HTML, CSS, JavaScript" },
+    tech: { fa: "HTML، CSS، JavaScript، رابط وب فارسی", en: "HTML, CSS, JavaScript, Persian web interface" },
     demo: true
   },
   cafe: {
     tag: { fa: "نرم‌افزار اختصاصی", en: "Custom software" },
     title: { fa: "کافه صفر", en: "Cafe Zero" },
     shots: [
-      { src: "assets/work/cafe-zero-main.jpg", fa: "صفحه اصلی صندوق", en: "Main counter screen" }
+      {
+        src: "assets/work/cafe-zero-main.jpg?v=24",
+        width: 1276,
+        height: 771,
+        fa: "صفحه صندوق؛ منو، فاکتور جاری، سفارش‌های باز، و خلاصه مالی",
+        en: "Counter screen: menu, current bill, open orders, and financial summary"
+      }
     ],
     role: {
-      fa: "طراحی جریان کار و پیاده‌سازی نرم‌افزار دسکتاپ.",
-      en: "Workflow design and desktop software implementation."
+      fa: "طراحی جریان کار صندوق و پیاده‌سازی نرم‌افزار دسکتاپ.",
+      en: "Counter workflow design and desktop software implementation."
     },
     problem: {
       fa: "صندوق کافه به ابزاری نیاز داشت که سفارش، نسیه، و جمع روزانه را در یک صفحه نگه دارد.",
       en: "A cafe counter needed one screen for orders, credit sales, and the daily total."
     },
     decision: {
-      fa: "سه ستون برای منو، فاکتور جاری، و سفارش‌های باز؛ با خلاصه فروش نقدی، کارتی، و نسیه در بالای صفحه.",
-      en: "Three columns for the menu, the current bill, and open orders, with cash, card, and credit totals at the top."
+      fa: "منو، فاکتور جاری، و سفارش‌های باز در سه ستون آمد. خلاصه فروش نقدی، کارتی، و نسیه بالای صفحه ماند تا وضعیت روز قبل از ثبت سفارش دیده شود.",
+      en: "The menu, current bill, and open orders sit in three columns. Cash, card, and credit totals stay at the top so the day is visible before an order is saved."
     },
     outcome: {
-      fa: "نرم‌افزار در حال اجرا دیده می‌شود: ثبت قلم، نوع پرداخت، و خلاصه مالی.",
-      en: "The running software shows item entry, payment type, and the financial summary."
+      fa: "نرم‌افزار در حال اجرا ثبت قلم، نوع پرداخت، مشتری، و خلاصه مالی را نشان می‌دهد.",
+      en: "The running software shows item entry, payment type, customer, and the financial summary."
     },
-    tech: { fa: "پایتون، رابط دسکتاپ، پایگاه داده محلی", en: "Python, desktop interface, local database" }
+    tech: { fa: "پایتون، Tkinter، پایگاه داده محلی", en: "Python, Tkinter, local database" }
   }
 };
 
@@ -84,22 +144,35 @@ const dialog = document.querySelector("#case-dialog");
 const menuToggle = document.querySelector(".menu-toggle");
 const mobileNav = document.querySelector("#mobile-nav");
 const languageToggle = document.querySelector(".language-toggle");
-let lang = localStorage.getItem("portfolio-lang") === "en" ? "en" : "fa";
+const navLinks = document.querySelectorAll('.desktop-nav a[href^="#"], .mobile-nav a[href^="#"]');
+let lang = "fa";
+try {
+  lang = localStorage.getItem("portfolio-lang") === "en" ? "en" : "fa";
+} catch (error) {}
 let openCase = null;
+let lastTrigger = null;
 
 function t(value) {
   return value[lang];
 }
 
+function setMeta(selector, attribute) {
+  const node = document.querySelector(selector);
+  if (!node || !node.dataset.fa || !node.dataset.en) return;
+  node.setAttribute(attribute, lang === "en" ? node.dataset.en : node.dataset.fa);
+}
+
 function applyLanguage(next) {
   lang = next;
-  localStorage.setItem("portfolio-lang", lang);
+  try {
+    localStorage.setItem("portfolio-lang", lang);
+  } catch (error) {}
   const english = lang === "en";
   document.documentElement.lang = english ? "en" : "fa";
   document.documentElement.dir = english ? "ltr" : "rtl";
 
   document.querySelectorAll("[data-fa][data-en]").forEach((node) => {
-    if (node.matches("title") || node.tagName === "TITLE") return;
+    if (node.matches("title, meta")) return;
     node.textContent = english ? node.dataset.en : node.dataset.fa;
   });
 
@@ -111,10 +184,11 @@ function applyLanguage(next) {
     node.setAttribute("alt", english ? node.dataset.enAlt : node.dataset.faAlt);
   });
 
-  const description = document.querySelector('meta[name="description"]');
-  if (description) {
-    description.setAttribute("content", english ? description.dataset.en : description.dataset.fa);
-  }
+  setMeta('meta[name="description"]', "content");
+  setMeta('meta[property="og:title"]', "content");
+  setMeta('meta[property="og:description"]', "content");
+  setMeta('meta[name="twitter:title"]', "content");
+  setMeta('meta[name="twitter:description"]', "content");
 
   const title = document.querySelector("title");
   document.title = english ? title.dataset.en : title.dataset.fa;
@@ -142,18 +216,25 @@ function fillDialog(id) {
   const shots = document.querySelector("#dialog-shots");
   shots.replaceChildren();
   item.shots.forEach((shot) => {
+    const figure = document.createElement("figure");
     const img = document.createElement("img");
+    const caption = document.createElement("figcaption");
     img.src = shot.src;
     img.alt = t(shot);
-    shots.append(img);
+    img.width = shot.width;
+    img.height = shot.height;
+    img.decoding = "async";
+    caption.textContent = t(shot);
+    figure.append(img, caption);
+    shots.append(figure);
   });
-  if (item.shots.length === 1) shots.style.gridTemplateColumns = "1fr";
-  else shots.style.gridTemplateColumns = "";
+  shots.classList.toggle("is-single", item.shots.length === 1);
 
   const demo = document.querySelector("#dialog-demo");
   const demoLink = document.querySelector("#dialog-demo-link");
   demo.hidden = !item.demo;
   demoLink.href = SIMORGH_DEMO;
+  demoLink.textContent = lang === "en" ? demoLink.dataset.en : demoLink.dataset.fa;
 }
 
 function syncMenuLabel() {
@@ -165,42 +246,110 @@ function syncMenuLabel() {
   menuToggle.setAttribute("aria-label", label);
 }
 
-function closeMenu() {
-  mobileNav.hidden = true;
-  menuToggle.setAttribute("aria-expanded", "false");
+function setMenu(open) {
+  mobileNav.hidden = !open;
+  menuToggle.setAttribute("aria-expanded", String(open));
+  document.body.classList.toggle("menu-open", open);
   syncMenuLabel();
 }
 
-document.querySelectorAll("[data-case]").forEach((button) => {
-  button.addEventListener("click", () => {
-    fillDialog(button.dataset.case);
-    dialog.showModal();
+function closeMenu() {
+  setMenu(false);
+}
+
+function openCaseDialog(id, trigger) {
+  if (!cases[id]) return;
+  lastTrigger = trigger || null;
+  fillDialog(id);
+  if (!dialog.open) dialog.showModal();
+  document.body.classList.add("dialog-open");
+}
+
+function assertSafeLinks() {
+  document.querySelectorAll("a[href]").forEach((link) => {
+    const href = link.getAttribute("href");
+    if (!href || href.startsWith("#") || href.startsWith("assets/")) return;
+    if (!ALLOWED_EXTERNAL.has(href)) {
+      link.removeAttribute("href");
+    }
   });
+}
+
+document.querySelectorAll("[data-case]").forEach((button) => {
+  button.addEventListener("click", () => openCaseDialog(button.dataset.case, button));
 });
 
 dialog.addEventListener("click", (event) => {
-  if (event.target === dialog) dialog.close();
+  const rect = dialog.getBoundingClientRect();
+  const inside =
+    event.clientX >= rect.left &&
+    event.clientX <= rect.right &&
+    event.clientY >= rect.top &&
+    event.clientY <= rect.bottom;
+  if (!inside) dialog.close();
 });
 
 dialog.addEventListener("close", () => {
   openCase = null;
+  document.body.classList.remove("dialog-open");
+  if (lastTrigger) lastTrigger.focus();
+  lastTrigger = null;
 });
 
 menuToggle.addEventListener("click", () => {
   const open = menuToggle.getAttribute("aria-expanded") === "true";
-  menuToggle.setAttribute("aria-expanded", String(!open));
-  mobileNav.hidden = open;
-  syncMenuLabel();
+  setMenu(!open);
 });
 
 mobileNav.querySelectorAll("a").forEach((link) => {
   link.addEventListener("click", closeMenu);
 });
 
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
+    closeMenu();
+    menuToggle.focus();
+  }
+});
+
+document.addEventListener("click", (event) => {
+  if (menuToggle.getAttribute("aria-expanded") !== "true") return;
+  if (mobileNav.contains(event.target) || menuToggle.contains(event.target)) return;
+  closeMenu();
+});
+
 languageToggle.addEventListener("click", () => {
   applyLanguage(lang === "fa" ? "en" : "fa");
 });
 
-applyLanguage(lang);
+if ("IntersectionObserver" in window) {
+  const sections = ["services", "work", "method", "about"]
+    .map((id) => document.getElementById(id))
+    .filter(Boolean);
+  const ratios = new Map();
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        ratios.set(entry.target.id, entry.isIntersecting ? entry.intersectionRatio : 0);
+      });
+      let currentId = "";
+      let best = 0;
+      ratios.forEach((ratio, id) => {
+        if (ratio > best) {
+          best = ratio;
+          currentId = id;
+        }
+      });
+      navLinks.forEach((link) => {
+        const current = currentId && link.getAttribute("href") === `#${currentId}`;
+        if (current) link.setAttribute("aria-current", "true");
+        else link.removeAttribute("aria-current");
+      });
+    },
+    { rootMargin: "-30% 0px -55% 0px", threshold: [0.15, 0.4, 0.7] }
+  );
+  sections.forEach((section) => observer.observe(section));
+}
 
-void KARLANCER;
+assertSafeLinks();
+applyLanguage(lang);

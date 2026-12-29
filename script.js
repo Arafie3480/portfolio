@@ -806,7 +806,25 @@ function setupObservers() {
       reveal.unobserve(entry.target);
     });
   }, { threshold: 0, rootMargin: "0px 0px -6% 0px" });
-  $$(".reveal").forEach((item) => reveal.observe(item));
+  let pending = $$(".reveal");
+  pending.forEach((item) => reveal.observe(item));
+  /* Safety net: content scrolled past quickly must never stay hidden. */
+  let sweepTimer = null;
+  const sweep = () => {
+    sweepTimer = null;
+    pending = pending.filter((item) => {
+      if (item.classList.contains("is-in")) return false;
+      if (item.hidden || item.getBoundingClientRect().top > window.innerHeight) return true;
+      item.classList.add("is-in");
+      reveal.unobserve(item);
+      return false;
+    });
+    if (!pending.length) window.removeEventListener("scroll", queueSweep);
+  };
+  const queueSweep = () => {
+    if (!sweepTimer) sweepTimer = setTimeout(sweep, 400);
+  };
+  window.addEventListener("scroll", queueSweep, { passive: true });
   document.documentElement.classList.add("js-motion");
   window.addEventListener("error", () => document.documentElement.classList.remove("js-motion"));
 }

@@ -258,7 +258,7 @@ html[lang="en"] .case-note h3{max-width:none}
 .case-dialog h2{font-size:clamp(26px,4vw,38px);margin-bottom:16px}
 .dialog-shots{display:grid;grid-template-columns:1fr;gap:16px;margin-bottom:18px}
 .dialog-shots figure{margin:0}
-.dialog-shots img{width:100%;border-radius:12px;border:1px solid var(--line);background:#101618}
+.dialog-shots img{width:100%;max-height:min(38vh,360px);object-fit:contain;object-position:top center;border-radius:12px;border:1px solid var(--line);background:#101618}
 .dialog-shots figcaption{margin-top:8px;color:var(--muted);font-size:13px}
 .dialog-fields{margin:0;display:grid;gap:14px}
 .dialog-fields div{display:grid;grid-template-columns:140px 1fr;gap:12px;padding-top:12px;border-top:1px solid var(--line)}

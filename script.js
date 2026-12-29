@@ -4,20 +4,20 @@ const ALLOWED_EXTERNAL = new Set([KARLANCER, SIMORGH_DEMO]);
 
 const cases = {
   institute: {
-    tag: { fa: "پروژه کارفرما · نمایش ناشناس", en: "Client project · anonymous view" },
-    title: { fa: "سایت مؤسسه فارسی", en: "Persian institute website" },
+    tag: { fa: "پروژه کارفرما · وبزی", en: "Client project · Webzi" },
+    title: { fa: "ایده آرای آرسس", en: "IAA Future" },
     shots: [
       {
-        src: "assets/work/institute-home.jpg?v=24",
+        src: "assets/work/institute-home.jpg?v=52",
         width: 1600,
-        height: 900,
-        fa: "خانه سایت خدماتی؛ معرفی مؤسسه و سه مسیر همکاری",
-        en: "Service-site home: institute introduction and three collaboration paths"
+        height: 1000,
+        fa: "خانه ایده آرای آرسس؛ معرفی خدمت و سه مسیر همکاری",
+        en: "IAA Future home: service introduction and three collaboration paths"
       },
       {
-        src: "assets/work/institute-path.jpg?v=24",
+        src: "assets/work/institute-path.jpg?v=52",
         width: 1600,
-        height: 340,
+        height: 600,
         fa: "صفحه مسیر همکاری با سه گزینه مشخص",
         en: "Collaboration-path page with three clear options"
       }
@@ -27,29 +27,80 @@ const cases = {
       en: "Persian interface design, service-site implementation, and a handoff meant to stay usable after launch."
     },
     problem: {
-      fa: "مؤسسه به سایتی راست‌چین نیاز داشت که خدمت را سریع معرفی کند و مسیر همکاری را جدا و مرحله‌به‌مرحله نشان دهد.",
-      en: "The institute needed an RTL site that introduced the service quickly and showed the collaboration path as its own sequence."
+      fa: "ایده آرای آرسس به سایتی راست‌چین نیاز داشت که خدمت را سریع معرفی کند و مسیر همکاری را جدا و مرحله‌به‌مرحله نشان دهد.",
+      en: "IAA Future needed an RTL site that introduced the service quickly and showed the collaboration path as its own sequence."
     },
     decision: {
       fa: "معرفی و اقدام اصلی در خانه ماند. همان خانه سه مسیر نخبگان، شرکت‌ها و استادان را نشان می‌دهد و صفحه مسیر همکاری این گزینه‌ها را جدا ادامه می‌دهد.",
       en: "The introduction and main action stayed on the home page. That page also shows three paths: distinguished clients, companies, and faculty. The collaboration-path page continues those options separately."
     },
     outcome: {
-      fa: "خانه خدماتی با سه مسیر همکاری، و صفحه جدا برای ادامه همان مسیر، تحویل شد.",
-      en: "A service home with three collaboration paths, plus a separate page that continues the same path, was delivered."
+      fa: "خانه خدماتی با سه مسیر همکاری، و صفحه جدا برای ادامه همان مسیر، روی وبزی تحویل شد.",
+      en: "A service home with three collaboration paths, plus a separate page that continues the same path, was delivered on Webzi."
     },
     tech: { fa: "وبزی، رابط فارسی راست‌چین", en: "Webzi, RTL Persian interface" }
   },
-  next: {
-    tag: { fa: "محصول وب سفارشی · نمایش ناشناس", en: "Custom web product · anonymous view" },
-    title: { fa: "رابط اختصاصی Next.js", en: "Custom Next.js interface" },
+  eodlift: {
+    tag: { fa: "پروژه کارفرما · وردپرس و المنتور", en: "Client project · WordPress and Elementor" },
+    title: { fa: "اطمینان اوج دماوند", en: "Etminan Owj Damavand" },
     shots: [
       {
-        src: "assets/work/institute-next-home.jpg?v=24",
+        src: "assets/work/eodlift-home.jpg?v=52",
         width: 1600,
-        height: 900,
+        height: 1000,
+        fa: "خانه سایت؛ معرفی خدمت نصب، تعمیر و سرویس آسانسور",
+        en: "Site home: elevator installation, repair, and service"
+      },
+      {
+        src: "assets/work/eodlift-services.jpg?v=52",
+        width: 1600,
+        height: 1000,
+        fa: "صفحه خدمات با کارت جدا برای هر خدمت",
+        en: "Services page with a separate card for each service"
+      },
+      {
+        src: "assets/work/eodlift-products.jpg?v=52",
+        width: 1600,
+        height: 1000,
+        fa: "صفحه محصولات با کارت جدا برای هر محصول",
+        en: "Products page with a separate card for each product"
+      }
+    ],
+    role: {
+      fa: "طراحی هویت بصری و پیاده‌سازی صفحات فارسی راست‌چین روی وردپرس و المنتور.",
+      en: "Visual identity design and Persian right-to-left pages on WordPress and Elementor."
+    },
+    problem: {
+      fa: "شرکت خدمات آسانسور به سایت شرکتی نیاز داشت که خدمت، محصول، و اقدام بعدی را در مسیر روشن نشان دهد.",
+      en: "The elevator service company needed a corporate site that showed the service, the product, and the next action on a clear path."
+    },
+    decision: {
+      fa: "خانه روی معرفی خدمت ماند و دو اقدام مشاهده خدمات و مشاهده محصولات گرفت. صفحات خدمات و محصولات هر مورد را با کارت جدا، عنوان، و توضیح کوتاه نشان می‌دهند.",
+      en: "The home page stayed on the service introduction and gained two actions: view services and view products. The services and products pages show each item as a separate card with a title and a short description."
+    },
+    outcome: {
+      fa: "خانه، صفحه خدمات، و صفحه محصولات با همین ساختار در این نمونه آمده است. راه تماس کارفرما داخل این صفحه نیست.",
+      en: "The home page, services page, and products page are shown here with that structure. The client contact path is not on this page."
+    },
+    tech: { fa: "وردپرس، المنتور، رابط فارسی راست‌چین", en: "WordPress, Elementor, RTL Persian interface" }
+  },
+  next: {
+    tag: { fa: "پیش‌نمایش محصول وب سفارشی", en: "Custom web product preview" },
+    title: { fa: "رابط Next.js ایده آرای آرسس", en: "IAA Future Next.js interface" },
+    shots: [
+      {
+        src: "assets/work/institute-next-home.jpg?v=52",
+        width: 1600,
+        height: 1000,
         fa: "هیرو پیش‌نمایش؛ پیام اصلی و دو اقدام جدا",
         en: "Preview hero: one main message and two separate actions"
+      },
+      {
+        src: "assets/work/institute-next-path.jpg?v=52",
+        width: 1600,
+        height: 1000,
+        fa: "مسیر همکاری در پیش‌نمایش Next.js، با پنج مرحله مشخص",
+        en: "Collaboration path in the Next.js preview, with five clear steps"
       }
     ],
     role: {
@@ -61,12 +112,12 @@ const cases = {
       en: "When the output needs a custom structure, a stock theme does not hold the main message, Persian navigation, and a separate action."
     },
     decision: {
-      fa: "هیرو روی یک پیام اصلی ماند. «اعلام آمادگی» و «بیشتر بدانید» دو اقدام جدا شدند. منو فارسی و راست‌چین ماند.",
-      en: "The hero stayed on one main message. “Announce readiness” and “Learn more” became two separate actions. Navigation stayed Persian and RTL."
+      fa: "هیرو روی یک پیام اصلی ماند. «اعلام آمادگی همکاری» و «درباره IAA» دو اقدام جدا شدند. منو فارسی و راست‌چین ماند.",
+      en: "The hero stayed on one main message. Collaboration readiness and About IAA became two separate actions. Navigation stayed Persian and RTL."
     },
     outcome: {
-      fa: "پیش‌نمایش رابط فارسی با یک پیام اصلی و دو اقدام جدا آماده شد. این نمونه جدا از سایت خدماتی تحویلی است.",
-      en: "A Persian interface preview with one main message and two separate actions was prepared. This sample is separate from the delivered service site."
+      fa: "پیش‌نمایش رابط فارسی با یک پیام اصلی و دو اقدام جدا آماده شد. این نمونه جدا از سایت تحویلی روی وبزی است.",
+      en: "A Persian interface preview with one main message and two separate actions was prepared. This sample is separate from the delivered Webzi site."
     },
     tech: { fa: "Next.js، رابط فارسی راست‌چین", en: "Next.js, RTL Persian interface" }
   },
@@ -137,6 +188,57 @@ const cases = {
       en: "The counter records orders, payment type, customer, and the daily financial summary on one screen."
     },
     tech: { fa: "پایتون، Tkinter، پایگاه داده محلی", en: "Python, Tkinter, local database" }
+  },
+  psychology: {
+    tag: { fa: "LANALANG · نرم‌افزار پژوهشی", en: "LANALANG · research software" },
+    title: { fa: "psychology-test", en: "psychology-test" },
+    shots: [
+      {
+        src: "assets/work/psychology-instructions.jpg?v=52",
+        width: 1600,
+        height: 900,
+        fa: "دستور شروع؛ خواندن واژه با صدا و کنترل با صفحه‌کلید",
+        en: "Opening instructions: name the word aloud and use the keyboard"
+      },
+      {
+        src: "assets/work/psychology-fixation.jpg?v=52",
+        width: 1600,
+        height: 900,
+        fa: "علامت تثبیت پیش از هر ترایال",
+        en: "Fixation mark before each trial"
+      },
+      {
+        src: "assets/work/psychology-word.jpg?v=52",
+        width: 1600,
+        height: 900,
+        fa: "واژه تمرینی روی میدان سیاه",
+        en: "A practice word on the black field"
+      },
+      {
+        src: "assets/work/psychology-mask.jpg?v=52",
+        width: 1600,
+        height: 900,
+        fa: "ماسک پس از نمایش کوتاه واژه",
+        en: "Mask after the brief word display"
+      }
+    ],
+    role: {
+      fa: "ساخت نرم‌افزار آزمایش: زمان‌بندی نمایش، ضبط صدا، و برآورد شروع گفتار.",
+      en: "Experiment software: display timing, voice recording, and vocal-onset estimation."
+    },
+    problem: {
+      fa: "پژوهش به اجرایی زمان‌بندی‌شده نیاز داشت که واژه انگلیسی را کوتاه نشان دهد، پاسخ گفتاری را ضبط کند، و شروع صدا را برای بازبینی آماده کند.",
+      en: "The study needed a timed run that briefly shows an English word, records the spoken response, and prepares the vocal onset for review."
+    },
+    decision: {
+      fa: "میدان سیاه و متن سفید ماند. هر ترایال با تثبیت شروع می‌شود، واژه کوتاه دیده می‌شود، و ماسک جای آن را می‌گیرد. چهار واژه برای تمرین و سی واژه برای بخش اصلی است.",
+      en: "The field stayed black with white type. Each trial starts with fixation, the word appears briefly, and a mask replaces it. Four words are for practice and thirty words are for the main task."
+    },
+    outcome: {
+      fa: "خروجی جلسه، تخمین شروع صدا و فایل‌های بازبینی را کنار هم می‌گذارد. نمره درستی پاسخ دستی است. این نمونه تشخیص بالینی نیست و دقت تأخیر دستگاه ادعا نشده است.",
+      en: "A session output places the vocal-onset estimate beside files for review. Response accuracy is scored by hand. This sample is not a clinical diagnosis, and device-latency accuracy is not claimed."
+    },
+    tech: { fa: "پایتون، PsychoPy، ضبط صدا", en: "Python, PsychoPy, voice recording" }
   }
 };
 

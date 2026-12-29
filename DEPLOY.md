@@ -21,11 +21,21 @@
 
 ## انتشار
 
-انتشار فقط وقتی انجام می‌شود که جداگانه درخواست شود.
+- برنچ `master` نسخه توسعه است.
+- GitHub Pages از ریشه برنچ `main` منتشر می‌کند.
 
-مسیر پیشنهادی، یک برنچ انتشار است که همان فایل‌های ریشه را سرو کند. از کپی دوگانه و ویرایش جداگانه در پوشه دیگر پرهیز کنید تا نسخه زنده با ریشه یکی بماند.
+برای انتشار، تغییرات را در `master` ادغام کنید و سپس همان فایل‌ها را با یک commit تازه روی `main` بگذارید. تاریخچه دو برنچ جداست، پس از force push استفاده نکنید.
 
-پس از انتشار، `https://devbyamir.com` را با Hard Refresh بررسی کنید.
+```bash
+git fetch origin master main
+git switch main
+git pull --ff-only origin main
+git restore --source=origin/master --staged --worktree -- .
+git commit -m "Publish portfolio update"
+git push origin main
+```
+
+پس از پایان build در GitHub Pages، `https://devbyamir.com` را با Hard Refresh بررسی کنید.
 
 ## دامنه
 

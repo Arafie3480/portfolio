@@ -23,3 +23,13 @@ temp/
 
 # Node modules
 node_modules/
+
+# Local archives
+Portfolio*.zip
+
+# Unanonymized client screenshots must never be published
+assets/work/raw/
+
+# Nested deploy clone (publishes separately to origin/main)
+Portfolio_Final_Deploy/
+

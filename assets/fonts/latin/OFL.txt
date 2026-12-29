@@ -1,5 +1,5 @@
-Copyright 2015 Google LLC. All Rights Reserved.
-LatinDigits is a digit subset of Noto Sans, distributed under the SIL Open Font License 1.1.
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+Inter is subset to Latin characters and distributed under the SIL Open Font License 1.1.
 
 PREAMBLE
 

@@ -4,7 +4,6 @@
 
 - `index.html`
 - `styles.css`
-- `designs.css`
 - `script.js`
 - `assets/`
 - `robots.txt`

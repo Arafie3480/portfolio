@@ -3,504 +3,648 @@ const SIMORGH_DEMO = "https://arafie3480.github.io/Simorgh-Air/";
 const ALLOWED_EXTERNAL = new Set([KARLANCER, SIMORGH_DEMO]);
 
 const cases = {
-  institute: {
-    tag: { fa: "پروژه کارفرما · وبزی", en: "Client project · Webzi" },
-    title: { fa: "ایده آرای آرسس", en: "IAA Future" },
-    shots: [
+  "eodlift": {
+    "tag": {
+      "fa": "پروژه کارفرما",
+      "en": "Client project"
+    },
+    "title": {
+      "fa": "اطمینان اوج دماوند",
+      "en": "Etminan Owj Damavand"
+    },
+    "kind": {
+      "fa": "سایت شرکتی خدمات آسانسور",
+      "en": "Elevator company website"
+    },
+    "shots": [
       {
-        src: "assets/work/institute-home.jpg?v=52",
-        width: 1600,
-        height: 1000,
-        fa: "خانه ایده آرای آرسس؛ معرفی خدمت و سه مسیر همکاری",
-        en: "IAA Future home: service introduction and three collaboration paths"
+        "src": "assets/work/eodlift-home.jpg?v=53",
+        "width": 1600,
+        "height": 1000,
+        "fa": "صفحه اصلی: معرفی خدمات و دو مسیر اصلی",
+        "en": "Home: service introduction and two main paths"
       },
       {
-        src: "assets/work/institute-path.jpg?v=52",
-        width: 1600,
-        height: 600,
-        fa: "صفحه مسیر همکاری با سه گزینه مشخص",
-        en: "Collaboration-path page with three clear options"
+        "src": "assets/work/eodlift-services.jpg?v=53",
+        "width": 1600,
+        "height": 1000,
+        "fa": "صفحه خدمات، از مشاوره تا اخذ استاندارد",
+        "en": "Services, from consultation to certification"
+      },
+      {
+        "src": "assets/work/eodlift-products.jpg?v=53",
+        "width": 1600,
+        "height": 1000,
+        "fa": "صفحه محصولات آسانسور و بالابر",
+        "en": "Elevator and lift products"
       }
     ],
-    role: {
-      fa: "طراحی رابط فارسی، پیاده‌سازی سایت خدماتی، و تحویل برای استفاده بعد از انتشار.",
-      en: "Persian interface design, service-site implementation, and a handoff meant to stay usable after launch."
+    "role": {
+      "fa": "طراحی هویت بصری و رابط کاربری، و پیاده‌سازی صفحات روی وردپرس و المنتور.",
+      "en": "Visual identity and interface design, plus implementation in WordPress and Elementor."
     },
-    problem: {
-      fa: "ایده آرای آرسس به سایتی راست‌چین نیاز داشت که خدمت را سریع معرفی کند و مسیر همکاری را جدا و مرحله‌به‌مرحله نشان دهد.",
-      en: "IAA Future needed an RTL site that introduced the service quickly and showed the collaboration path as its own sequence."
+    "problem": {
+      "fa": "شرکت به حضوری آنلاین و قابل اعتماد نیاز داشت تا مالکان و سازندگان ساختمان خدمات و محصولاتش را سریع پیدا کنند.",
+      "en": "The company needed a credible online presence where building owners and builders could quickly find its services and products."
     },
-    decision: {
-      fa: "معرفی و اقدام اصلی در خانه ماند. همان خانه سه مسیر نخبگان، شرکت‌ها و استادان را نشان می‌دهد و صفحه مسیر همکاری این گزینه‌ها را جدا ادامه می‌دهد.",
-      en: "The introduction and main action stayed on the home page. That page also shows three paths: distinguished clients, companies, and faculty. The collaboration-path page continues those options separately."
+    "decision": {
+      "fa": "صفحه اصلی را روی معرفی شرکت و دو مسیر «خدمات» و «محصولات» متمرکز کردم. هر خدمت و محصول کارت و بخش مستقل دارد و صفحات با المنتور قابل ویرایش‌اند.",
+      "en": "I focused the home page on the company and two paths, services and products. Each item has its own card and section, and pages stay editable in Elementor."
     },
-    outcome: {
-      fa: "خانه خدماتی با سه مسیر همکاری، و صفحه جدا برای ادامه همان مسیر، روی وبزی تحویل شد.",
-      en: "A service home with three collaboration paths, plus a separate page that continues the same path, was delivered on Webzi."
+    "outcome": {
+      "fa": "سایت شرکتی فارسی منتشر شد؛ با صفحه اصلی، خدمات، محصولات، درباره ما و تماس.",
+      "en": "A Persian corporate website was launched with home, services, products, about, and contact pages."
     },
-    tech: { fa: "وبزی، رابط فارسی راست‌چین", en: "Webzi, RTL Persian interface" }
+    "tech": {
+      "fa": "وردپرس، المنتور، HTML و CSS",
+      "en": "WordPress, Elementor, HTML and CSS"
+    }
   },
-  eodlift: {
-    tag: { fa: "پروژه کارفرما · وردپرس و المنتور", en: "Client project · WordPress and Elementor" },
-    title: { fa: "اطمینان اوج دماوند", en: "Etminan Owj Damavand" },
-    shots: [
+  "institute": {
+    "tag": {
+      "fa": "پروژه کارفرما",
+      "en": "Client project"
+    },
+    "title": {
+      "fa": "ایده آرای آرسس",
+      "en": "IAA Future"
+    },
+    "kind": {
+      "fa": "سایت مؤسسه علمی",
+      "en": "Scientific institute website"
+    },
+    "shots": [
       {
-        src: "assets/work/eodlift-home.jpg?v=52",
-        width: 1600,
-        height: 1000,
-        fa: "خانه سایت؛ معرفی خدمت نصب، تعمیر و سرویس آسانسور",
-        en: "Site home: elevator installation, repair, and service"
+        "src": "assets/work/institute-home.jpg?v=53",
+        "width": 1600,
+        "height": 1000,
+        "fa": "صفحه اصلی و سه مسیر همکاری",
+        "en": "Home and the three collaboration paths"
       },
       {
-        src: "assets/work/eodlift-services.jpg?v=52",
-        width: 1600,
-        height: 1000,
-        fa: "صفحه خدمات با کارت جدا برای هر خدمت",
-        en: "Services page with a separate card for each service"
-      },
-      {
-        src: "assets/work/eodlift-products.jpg?v=52",
-        width: 1600,
-        height: 1000,
-        fa: "صفحه محصولات با کارت جدا برای هر محصول",
-        en: "Products page with a separate card for each product"
+        "src": "assets/work/institute-path.jpg?v=53",
+        "width": 1584,
+        "height": 520,
+        "fa": "صفحه انتخاب مسیر همکاری",
+        "en": "Collaboration path selection"
       }
     ],
-    role: {
-      fa: "طراحی هویت بصری و پیاده‌سازی صفحات فارسی راست‌چین روی وردپرس و المنتور.",
-      en: "Visual identity design and Persian right-to-left pages on WordPress and Elementor."
+    "role": {
+      "fa": "طراحی ساختار و رابط فارسی سایت و پیاده‌سازی آن روی وبزی.",
+      "en": "Structure and Persian interface design, and implementation on Webzi."
     },
-    problem: {
-      fa: "شرکت خدمات آسانسور به سایت شرکتی نیاز داشت که خدمت، محصول، و اقدام بعدی را در مسیر روشن نشان دهد.",
-      en: "The elevator service company needed a corporate site that showed the service, the product, and the next action on a clear path."
+    "problem": {
+      "fa": "مؤسسه با سه گروه متفاوت کار می‌کند و هر بازدیدکننده باید سریع بفهمد کدام مسیر برای اوست.",
+      "en": "The institute works with three different groups, and each visitor needs to see quickly which path is theirs."
     },
-    decision: {
-      fa: "خانه روی معرفی خدمت ماند و دو اقدام مشاهده خدمات و مشاهده محصولات گرفت. صفحات خدمات و محصولات هر مورد را با کارت جدا، عنوان، و توضیح کوتاه نشان می‌دهند.",
-      en: "The home page stayed on the service introduction and gained two actions: view services and view products. The services and products pages show each item as a separate card with a title and a short description."
+    "decision": {
+      "fa": "هر سه مسیر را در صفحه اصلی گذاشتم و همه دکمه‌های اصلی را به یک اقدام واحد رساندم تا انتخاب برای مخاطب ساده بماند.",
+      "en": "I placed all three paths on the home page and tied every primary button to one action, keeping the choice simple."
     },
-    outcome: {
-      fa: "خانه، صفحه خدمات، و صفحه محصولات با همین ساختار در این نمونه آمده است. راه تماس کارفرما داخل این صفحه نیست.",
-      en: "The home page, services page, and products page are shown here with that structure. The client contact path is not on this page."
+    "outcome": {
+      "fa": "سایت هشت‌صفحه‌ای روی وبزی منتشر شد و تیم مؤسسه می‌تواند محتوای آن را مدیریت کند.",
+      "en": "An eight-page website was launched on Webzi, and the institute team can manage its content."
     },
-    tech: { fa: "وردپرس، المنتور، رابط فارسی راست‌چین", en: "WordPress, Elementor, RTL Persian interface" }
+    "tech": {
+      "fa": "وبزی، رابط فارسی راست‌چین",
+      "en": "Webzi, RTL Persian interface"
+    }
   },
-  next: {
-    tag: { fa: "پیش‌نمایش محصول وب سفارشی", en: "Custom web product preview" },
-    title: { fa: "رابط Next.js ایده آرای آرسس", en: "IAA Future Next.js interface" },
-    shots: [
+  "next": {
+    "tag": {
+      "fa": "پیش‌نمایش محصول وب",
+      "en": "Web product preview"
+    },
+    "title": {
+      "fa": "نسخه Next.js مؤسسه IAA",
+      "en": "IAA Next.js prototype"
+    },
+    "kind": {
+      "fa": "رابط وب کدنویسی‌شده",
+      "en": "Custom-coded web interface"
+    },
+    "shots": [
       {
-        src: "assets/work/institute-next-home.jpg?v=52",
-        width: 1600,
-        height: 1000,
-        fa: "هیرو پیش‌نمایش؛ پیام اصلی و دو اقدام جدا",
-        en: "Preview hero: one main message and two separate actions"
+        "src": "assets/work/institute-next-home.jpg?v=53",
+        "width": 1440,
+        "height": 900,
+        "fa": "صفحه اصلی نسخه Next.js",
+        "en": "Next.js prototype home"
       },
       {
-        src: "assets/work/institute-next-path.jpg?v=52",
-        width: 1600,
-        height: 1000,
-        fa: "مسیر همکاری در پیش‌نمایش Next.js، با پنج مرحله مشخص",
-        en: "Collaboration path in the Next.js preview, with five clear steps"
+        "src": "assets/work/institute-next-path.jpg?v=53",
+        "width": 1440,
+        "height": 900,
+        "fa": "مسیر پنج‌مرحله‌ای همکاری",
+        "en": "Five-step collaboration journey"
+      },
+      {
+        "src": "assets/work/institute-next-mobile.jpg?v=53",
+        "width": 780,
+        "height": 1560,
+        "fa": "نمای موبایل",
+        "en": "Mobile view"
       }
     ],
-    role: {
-      fa: "طراحی و پیش‌نمایش رابط فارسی اختصاصی با Next.js.",
-      en: "Design and preview of a custom Persian interface in Next.js."
+    "role": {
+      "fa": "طراحی رابط و توسعه کامل نسخه پیش‌نمایش.",
+      "en": "Interface design and full development of the prototype."
     },
-    problem: {
-      fa: "وقتی خروجی باید ساختار اختصاصی داشته باشد، قالب آماده جای پیام اصلی، منوی فارسی، و اقدام جدا را نمی‌دهد.",
-      en: "When the output needs a custom structure, a stock theme does not hold the main message, Persian navigation, and a separate action."
+    "problem": {
+      "fa": "پیش از اجرا روی سایت‌ساز، کارفرما باید ساختار صفحات، لحن و مسیرهای ورود را در یک نسخه قابل استفاده می‌دید.",
+      "en": "Before the site-builder build, the client needed to review page structure, tone, and entry paths in a working version."
     },
-    decision: {
-      fa: "هیرو روی یک پیام اصلی ماند. «اعلام آمادگی همکاری» و «درباره IAA» دو اقدام جدا شدند. منو فارسی و راست‌چین ماند.",
-      en: "The hero stayed on one main message. Collaboration readiness and About IAA became two separate actions. Navigation stayed Persian and RTL."
+    "decision": {
+      "fa": "رابط را با کامپوننت‌های اختصاصی ساختم، برای هر گروه مخاطب صفحه و فرم جدا گذاشتم و مسیرها و فرم‌ها را با تست خودکار پوشش دادم.",
+      "en": "I built bespoke components, gave each audience its own page and form, and covered routes and forms with automated tests."
     },
-    outcome: {
-      fa: "پیش‌نمایش رابط فارسی با یک پیام اصلی و دو اقدام جدا آماده شد. این نمونه جدا از سایت تحویلی روی وبزی است.",
-      en: "A Persian interface preview with one main message and two separate actions was prepared. This sample is separate from the delivered Webzi site."
+    "outcome": {
+      "fa": "پیش‌نمایشی واکنش‌گرا با سئوی پایه. فرم‌ها ورودی را اعتبارسنجی می‌کنند و در این نسخه داده‌ای ذخیره یا ارسال نمی‌شود.",
+      "en": "A responsive prototype with core SEO. Forms validate input; this version does not store or send data."
     },
-    tech: { fa: "Next.js، رابط فارسی راست‌چین", en: "Next.js, RTL Persian interface" }
+    "tech": {
+      "fa": "Next.js، React، TypeScript، Tailwind CSS",
+      "en": "Next.js, React, TypeScript, Tailwind CSS"
+    }
   },
-  simorgh: {
-    tag: { fa: "دموی نمایشی · برند ساختگی", en: "Showcase demo · fictional brand" },
-    title: { fa: "سیمرغ ایر", en: "Simorgh Air" },
-    shots: [
+  "simorgh": {
+    "tag": {
+      "fa": "دموی تعاملی · برند فرضی",
+      "en": "Interactive demo · fictional brand"
+    },
+    "title": {
+      "fa": "سیمرغ ایر",
+      "en": "Simorgh Air"
+    },
+    "kind": {
+      "fa": "رابط رزرو پرواز",
+      "en": "Flight booking interface"
+    },
+    "shots": [
       {
-        src: "assets/work/simorgh-home.jpg?v=24",
-        width: 1600,
-        height: 900,
-        fa: "خانه دمو؛ پیام سفر و فرم جست‌وجوی پرواز",
-        en: "Demo home: travel message and flight search form"
+        "src": "assets/work/simorgh-home.jpg?v=53",
+        "width": 1584,
+        "height": 891,
+        "fa": "صفحه اصلی و فرم جست‌وجوی پرواز",
+        "en": "Home and flight search"
       },
       {
-        src: "assets/work/simorgh-destinations.jpg?v=24",
-        width: 1600,
-        height: 900,
-        fa: "مقصدهای محبوب با قیمت شروع و اقدام مشاهده",
-        en: "Popular destinations with a starting price and a view action"
+        "src": "assets/work/simorgh-destinations.jpg?v=53",
+        "width": 1440,
+        "height": 900,
+        "fa": "کاروسل مقصدهای محبوب",
+        "en": "Popular destinations carousel"
+      },
+      {
+        "src": "assets/work/simorgh-mobile.jpg?v=53",
+        "width": 780,
+        "height": 1560,
+        "fa": "نمای موبایل",
+        "en": "Mobile view"
       }
     ],
-    role: {
-      fa: "طراحی و پیاده‌سازی رابط فارسی یک دموی مستقل.",
-      en: "Design and implementation of a Persian interface for an independent demo."
+    "role": {
+      "fa": "طراحی و پیاده‌سازی کامل این دموی مستقل.",
+      "en": "Full design and build of this independent demo."
     },
-    problem: {
-      fa: "لازم بود رزرو و معرفی مقصد با متن فارسی خوانا و جست‌وجوی مشخص دیده شود، بدون استفاده از برند هواپیمایی واقعی.",
-      en: "Booking and destinations needed readable Persian copy and a clear search, without using a real airline brand."
+    "problem": {
+      "fa": "می‌خواستم نشان دهم یک رابط شلوغ مثل رزرو پرواز در فارسی هم می‌تواند مرتب، خوانا و خوش‌دست باشد.",
+      "en": "I wanted to show that a dense interface like flight booking can feel orderly and readable in Persian."
     },
-    decision: {
-      fa: "برند ساختگی سیمرغ ایر، تصویر هیرو، و فرم جست‌وجو در خانه آمد. مقصدها با کارت، قیمت شروع، و اقدام مشاهده در ادامه مسیر قرار گرفت.",
-      en: "A fictional Simorgh Air brand, a photographic hero, and a search form sit on the home page. Destinations follow as cards with a starting price and a view action."
+    "decision": {
+      "fa": "فرم رزرو را روی لبه تصویر اصلی گذاشتم و مقصدها را در کاروسلی با قیمت نمونه چیدم. همه‌چیز بدون فریم‌ورک ساخته شده است.",
+      "en": "I set the booking form over the edge of the hero image and arranged destinations in a carousel with sample prices. It is built without a framework."
     },
-    outcome: {
-      fa: "دموی زنده با جست‌وجوی پرواز و کارت مقصدها برای باز کردن آماده است.",
-      en: "A live demo with flight search and destination cards is ready to open."
+    "outcome": {
+      "fa": "دموی زنده و دوزبانه که از همین پنجره باز می‌شود. برند و قیمت‌ها فرضی‌اند.",
+      "en": "A live bilingual demo you can open from this window. The brand and prices are fictional."
     },
-    tech: { fa: "HTML، CSS، JavaScript، رابط وب فارسی", en: "HTML, CSS, JavaScript, Persian web interface" },
-    demo: true
+    "tech": {
+      "fa": "HTML، CSS، JavaScript",
+      "en": "HTML, CSS, JavaScript"
+    },
+    "demo": true
   },
-  cafe: {
-    tag: { fa: "نرم‌افزار اختصاصی", en: "Custom software" },
-    title: { fa: "کافه صفر", en: "Cafe Zero" },
-    shots: [
+  "cafe": {
+    "tag": {
+      "fa": "نرم‌افزار دسکتاپ",
+      "en": "Desktop software"
+    },
+    "title": {
+      "fa": "کافه صفر",
+      "en": "Cafe Zero"
+    },
+    "kind": {
+      "fa": "سامانه صندوق و حسابداری کافه",
+      "en": "Cafe POS and bookkeeping"
+    },
+    "shots": [
       {
-        src: "assets/work/cafe-zero-main.jpg?v=24",
-        width: 1276,
-        height: 771,
-        fa: "صفحه صندوق؛ منو، فاکتور جاری، سفارش‌های باز، و خلاصه مالی",
-        en: "Counter screen: menu, current bill, open orders, and financial summary"
+        "src": "assets/work/cafe-zero-main.jpg?v=53",
+        "width": 1258,
+        "height": 739,
+        "fa": "صفحه اصلی صندوق کافه صفر",
+        "en": "Cafe Zero main counter screen"
       }
     ],
-    role: {
-      fa: "طراحی جریان کار صندوق و پیاده‌سازی نرم‌افزار دسکتاپ.",
-      en: "Counter workflow design and desktop software implementation."
+    "role": {
+      "fa": "طراحی جریان کار صندوق و توسعه نرم‌افزار دسکتاپ.",
+      "en": "Counter workflow design and desktop development."
     },
-    problem: {
-      fa: "صندوق کافه به ابزاری نیاز داشت که سفارش، نسیه، و جمع روزانه را در یک صفحه نگه دارد.",
-      en: "A cafe counter needed one screen for orders, credit sales, and the daily total."
+    "problem": {
+      "fa": "صندوق‌دار کافه باید سفارش بگیرد، صف آماده‌سازی را دنبال کند و حساب روز را بداند، بدون جابه‌جایی بین چند برنامه.",
+      "en": "A cafe cashier needs to take orders, follow the preparation queue, and know the day’s numbers without switching apps."
     },
-    decision: {
-      fa: "منو، فاکتور جاری، و سفارش‌های باز در سه ستون آمد. خلاصه فروش نقدی، کارتی، و نسیه بالای صفحه ماند تا وضعیت روز قبل از ثبت سفارش دیده شود.",
-      en: "The menu, current bill, and open orders sit in three columns. Cash, card, and credit totals stay at the top so the day is visible before an order is saved."
+    "decision": {
+      "fa": "کار اصلی را در سه ستون کنار هم چیدم، خلاصه مالی را بالای صفحه ثابت کردم و هزینه‌ها و مشتریان نسیه را در تب‌های جدا گذاشتم.",
+      "en": "I arranged the core work in three columns, pinned the financial summary to the top, and moved expenses and credit customers into tabs."
     },
-    outcome: {
-      fa: "صندوق در یک صفحه سفارش، نوع پرداخت، مشتری، و خلاصه مالی روزانه را ثبت و نشان می‌دهد.",
-      en: "The counter records orders, payment type, customer, and the daily financial summary on one screen."
+    "outcome": {
+      "fa": "نرم‌افزاری که سفارش را از ثبت تا تحویل دنبال می‌کند و فروش، هزینه و سود روز را نشان می‌دهد.",
+      "en": "An app that follows each order from entry to handover and shows the day’s sales, expenses, and profit."
     },
-    tech: { fa: "پایتون، Tkinter، پایگاه داده محلی", en: "Python, Tkinter, local database" }
+    "tech": {
+      "fa": "Python، Tkinter، پایگاه داده محلی",
+      "en": "Python, Tkinter, local database"
+    }
   },
-  psychology: {
-    tag: { fa: "LANALANG · نرم‌افزار پژوهشی", en: "LANALANG · research software" },
-    title: { fa: "psychology-test", en: "psychology-test" },
-    shots: [
+  "psychology": {
+    "tag": {
+      "fa": "نرم‌افزار پژوهشی · LANALANG",
+      "en": "Research software · LANALANG"
+    },
+    "title": {
+      "fa": "psychology-test",
+      "en": "psychology-test"
+    },
+    "kind": {
+      "fa": "آزمایش زمان‌بندی‌شده خواندن واژه",
+      "en": "Timed word-reading experiment"
+    },
+    "shots": [
       {
-        src: "assets/work/psychology-instructions.jpg?v=52",
-        width: 1600,
-        height: 900,
-        fa: "دستور شروع؛ خواندن واژه با صدا و کنترل با صفحه‌کلید",
-        en: "Opening instructions: name the word aloud and use the keyboard"
+        "src": "assets/work/psychology-instructions.jpg?v=53",
+        "width": 1600,
+        "height": 900,
+        "fa": "بازسازی صفحه راهنمای آزمایش",
+        "en": "Reconstruction of the instruction screen"
       },
       {
-        src: "assets/work/psychology-fixation.jpg?v=52",
-        width: 1600,
-        height: 900,
-        fa: "علامت تثبیت پیش از هر ترایال",
-        en: "Fixation mark before each trial"
+        "src": "assets/work/psychology-fixation.jpg?v=53",
+        "width": 1600,
+        "height": 900,
+        "fa": "علامت تمرکز پیش از هر واژه",
+        "en": "Fixation mark before each word"
       },
       {
-        src: "assets/work/psychology-word.jpg?v=52",
-        width: 1600,
-        height: 900,
-        fa: "واژه تمرینی روی میدان سیاه",
-        en: "A practice word on the black field"
+        "src": "assets/work/psychology-word.jpg?v=53",
+        "width": 1600,
+        "height": 900,
+        "fa": "یک واژه تمرینی",
+        "en": "A practice word"
       },
       {
-        src: "assets/work/psychology-mask.jpg?v=52",
-        width: 1600,
-        height: 900,
-        fa: "ماسک پس از نمایش کوتاه واژه",
-        en: "Mask after the brief word display"
+        "src": "assets/work/psychology-mask.jpg?v=53",
+        "width": 1600,
+        "height": 900,
+        "fa": "پوشش پس از نمایش واژه",
+        "en": "Mask after the word"
       }
     ],
-    role: {
-      fa: "ساخت نرم‌افزار آزمایش: زمان‌بندی نمایش، ضبط صدا، و برآورد شروع گفتار.",
-      en: "Experiment software: display timing, voice recording, and vocal-onset estimation."
+    "role": {
+      "fa": "توسعه نرم‌افزار آزمایش: زمان‌بندی نمایش، ضبط صدا، تخمین شروع گفتار و خروجی داده.",
+      "en": "Experiment software development: display timing, audio recording, speech-onset estimation, and data export."
     },
-    problem: {
-      fa: "پژوهش به اجرایی زمان‌بندی‌شده نیاز داشت که واژه انگلیسی را کوتاه نشان دهد، پاسخ گفتاری را ضبط کند، و شروع صدا را برای بازبینی آماده کند.",
-      en: "The study needed a timed run that briefly shows an English word, records the spoken response, and prepares the vocal onset for review."
+    "problem": {
+      "fa": "پژوهشگر به ابزاری نیاز داشت که واژه‌ها را با زمان‌بندی دقیق نشان دهد و فاصله تا شروع پاسخ گفتاری را برای هر واژه ثبت کند.",
+      "en": "The researcher needed a tool that shows words on a precise schedule and records the delay before each spoken response."
     },
-    decision: {
-      fa: "میدان سیاه و متن سفید ماند. هر ترایال با تثبیت شروع می‌شود، واژه کوتاه دیده می‌شود، و ماسک جای آن را می‌گیرد. چهار واژه برای تمرین و سی واژه برای بخش اصلی است.",
-      en: "The field stayed black with white type. Each trial starts with fixation, the word appears briefly, and a mask replaces it. Four words are for practice and thirty words are for the main task."
+    "decision": {
+      "fa": "آستانه تشخیص صدا از نویز پیش از هر واژه محاسبه می‌شود. اگر تخمین معتبر نباشد، به‌جای عدد ساختگی دلیل آن ثبت می‌شود.",
+      "en": "The detection threshold adapts to the noise before each word. When no valid estimate exists, the reason is logged in place of a made-up number."
     },
-    outcome: {
-      fa: "خروجی جلسه، تخمین شروع صدا و فایل‌های بازبینی را کنار هم می‌گذارد. نمره درستی پاسخ دستی است. این نمونه تشخیص بالینی نیست و دقت تأخیر دستگاه ادعا نشده است.",
-      en: "A session output places the vocal-onset estimate beside files for review. Response accuracy is scored by hand. This sample is not a clinical diagnosis, and device-latency accuracy is not claimed."
+    "outcome": {
+      "fa": "هر جلسه فایل اکسل و کلیپ صوتی پاسخ‌ها را تحویل می‌دهد و نمره‌دهی را ارزیاب انجام می‌دهد. این ابزار پژوهشی است و کاربرد تشخیصی بالینی ندارد. تصاویر، بازسازی صفحه‌های آزمایش‌اند.",
+      "en": "Each session produces an Excel file and audio clips, and raters score responses by hand. This is a research tool with no clinical diagnostic use. The images reconstruct the experiment screens."
     },
-    tech: { fa: "پایتون، PsychoPy، ضبط صدا", en: "Python, PsychoPy, voice recording" }
+    "tech": {
+      "fa": "Python، PsychoPy، پردازش صوت",
+      "en": "Python, PsychoPy, audio processing"
+    }
   }
 };
 
-const dialog = document.querySelector("#case-dialog");
-const menuToggle = document.querySelector(".menu-toggle");
-const mobileNav = document.querySelector("#mobile-nav");
-const languageToggle = document.querySelector(".language-toggle");
-const navLinks = document.querySelectorAll('.desktop-nav a[href^="#"], .mobile-nav a[href^="#"]');
+const caseIds = Object.keys(cases);
+const $ = (selector, root = document) => root.querySelector(selector);
+const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+const dialog = $("#case-dialog");
+const menuToggle = $(".menu-toggle");
+const mobileNav = $("#mobile-nav");
+const languageToggle = $(".language-toggle");
+const header = $(".site-header");
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
 let lang = "fa";
 try {
   lang = localStorage.getItem("portfolio-lang") === "en" ? "en" : "fa";
 } catch (error) {}
 let openCase = null;
+let shotIndex = 0;
 let lastTrigger = null;
+let showIndex = 0;
 
-function t(value) {
-  return value[lang];
-}
-
-function setMeta(selector, attribute) {
-  const node = document.querySelector(selector);
-  if (!node || !node.dataset.fa || !node.dataset.en) return;
-  node.setAttribute(attribute, lang === "en" ? node.dataset.en : node.dataset.fa);
-}
+const t = (value) => value[lang];
+const pick = (fa, en) => (lang === "en" ? en : fa);
 
 function applyLanguage(next) {
   lang = next;
   try {
     localStorage.setItem("portfolio-lang", lang);
   } catch (error) {}
-  const english = lang === "en";
-  document.documentElement.lang = english ? "en" : "fa";
-  document.documentElement.dir = english ? "ltr" : "rtl";
+  const root = document.documentElement;
+  root.lang = lang;
+  root.dir = pick("rtl", "ltr");
 
-  document.querySelectorAll("[data-fa][data-en]").forEach((node) => {
-    if (node.matches("title, meta")) return;
-    node.textContent = english ? node.dataset.en : node.dataset.fa;
+  $$("[data-fa][data-en]").forEach((node) => {
+    const value = node.dataset[lang];
+    if (node.tagName === "META") node.setAttribute("content", value);
+    else node.textContent = value;
   });
+  $$("[data-fa-aria]").forEach((node) => node.setAttribute("aria-label", pick(node.dataset.faAria, node.dataset.enAria)));
+  $$("[data-fa-alt]").forEach((node) => node.setAttribute("alt", pick(node.dataset.faAlt, node.dataset.enAlt)));
+  $('meta[property="og:locale"]').setAttribute("content", pick("fa_IR", "en_US"));
 
-  document.querySelectorAll("[data-fa-aria][data-en-aria]").forEach((node) => {
-    node.setAttribute("aria-label", english ? node.dataset.enAria : node.dataset.faAria);
-  });
+  languageToggle.setAttribute("aria-label", pick("Switch to English", "تغییر به فارسی"));
+  const label = $("span", languageToggle);
+  label.textContent = pick("EN", "فا");
+  label.lang = pick("en", "fa");
 
-  document.querySelectorAll("[data-fa-alt][data-en-alt]").forEach((node) => {
-    node.setAttribute("alt", english ? node.dataset.enAlt : node.dataset.faAlt);
-  });
-
-  setMeta('meta[name="description"]', "content");
-  setMeta('meta[property="og:title"]', "content");
-  setMeta('meta[property="og:description"]', "content");
-  setMeta('meta[name="twitter:title"]', "content");
-  setMeta('meta[name="twitter:description"]', "content");
-
-  const title = document.querySelector("title");
-  document.title = english ? title.dataset.en : title.dataset.fa;
-
-  languageToggle.setAttribute("aria-pressed", String(english));
-  languageToggle.setAttribute("aria-label", english ? "تغییر به فارسی" : "Switch to English");
-  languageToggle.querySelector("span").textContent = english ? "FA" : "EN";
   syncMenuLabel();
-
-  if (openCase && dialog.open) fillDialog(openCase);
+  showSlide(showIndex);
+  if (openCase) fillDialog(openCase, shotIndex);
 }
 
-function fillDialog(id) {
+/* Hero showcase */
+const showcase = $(".showcase");
+const showcaseMain = $(".showcase-main");
+let showTimer = null;
+let showAuto = !reduceMotion;
+let showHeld = false;
+
+function showSlide(index) {
+  showIndex = (index + caseIds.length) % caseIds.length;
+  const id = caseIds[showIndex];
+  $$(".slide").forEach((slide, i) => slide.classList.toggle("is-active", i === showIndex));
+  $$(".thumb").forEach((thumb, i) => thumb.setAttribute("aria-pressed", String(i === showIndex)));
+  showcaseMain.dataset.case = id;
+  $("#show-title").textContent = t(cases[id].title);
+  $("#show-kind").textContent = t(cases[id].kind);
+  scheduleSlide();
+}
+
+function scheduleSlide() {
+  clearTimeout(showTimer);
+  const running = showAuto && !showHeld && !dialog.open;
+  showcase.classList.remove("is-playing");
+  if (!running) return;
+  void showcase.offsetWidth;
+  showcase.classList.add("is-playing");
+  showTimer = setTimeout(() => showSlide(showIndex + 1), 5000);
+}
+
+$$(".thumb").forEach((thumb, i) =>
+  thumb.addEventListener("click", () => {
+    showAuto = false;
+    showSlide(i);
+  })
+);
+const hold = (value) => {
+  if (showHeld === value) return;
+  showHeld = value;
+  scheduleSlide();
+};
+showcase.addEventListener("pointerenter", (e) => e.pointerType === "mouse" && hold(true));
+showcase.addEventListener("pointerleave", (e) => e.pointerType === "mouse" && hold(false));
+showcase.addEventListener("focusin", (e) => e.target.matches(":focus-visible") && hold(true));
+showcase.addEventListener("focusout", () => hold(false));
+
+/* Filters */
+$$("[data-filter]").forEach((button) =>
+  button.addEventListener("click", () => {
+    const filter = button.dataset.filter;
+    $$("[data-filter]").forEach((b) => b.setAttribute("aria-pressed", String(b === button)));
+    $$(".case").forEach((card) => {
+      card.hidden = filter !== "all" && card.dataset.cat !== filter;
+      if (!card.hidden) {
+        card.classList.add("is-in");
+        if (!reduceMotion && card.animate) {
+          card.animate([{ opacity: 0, transform: "translateY(14px)" }, { opacity: 1, transform: "none" }], { duration: 380, easing: "cubic-bezier(.2,.7,.2,1)" });
+        }
+      }
+    });
+  })
+);
+
+/* Lab demo */
+const lab = $(".lab");
+const labToggle = $(".lab-toggle");
+const labDurations = [1100, 1300, 1100, 2000];
+const practiceWords = ["apple", "window", "hospital", "beautiful"];
+let phase = 1;
+let wordIndex = 0;
+let labPlaying = !reduceMotion;
+let labVisible = false;
+let labTimer = null;
+
+function setPhase(next) {
+  phase = next;
+  lab.dataset.phase = String(phase);
+  lab.style.setProperty("--dur", `${labDurations[phase]}ms`);
+  $$(".lab-step").forEach((step, i) => step.setAttribute("aria-pressed", String(i === phase)));
+  runLab();
+}
+
+function runLab() {
+  clearTimeout(labTimer);
+  const running = labPlaying && labVisible;
+  lab.classList.toggle("is-playing", running);
+  labToggle.classList.toggle("is-paused", !labPlaying);
+  labToggle.setAttribute("aria-pressed", String(!labPlaying));
+  if (!running) return;
+  labTimer = setTimeout(() => {
+    const next = (phase + 1) % 4;
+    if (next === 0) {
+      wordIndex = (wordIndex + 1) % practiceWords.length;
+      $(".lab-word").textContent = practiceWords[wordIndex];
+    }
+    setPhase(next);
+  }, labDurations[phase]);
+}
+
+labToggle.addEventListener("click", () => {
+  labPlaying = !labPlaying;
+  setPhase(phase);
+});
+$$(".lab-step").forEach((step, i) =>
+  step.addEventListener("click", () => {
+    labPlaying = false;
+    setPhase(i);
+  })
+);
+
+/* Dialog */
+function showShot(index) {
+  const item = cases[openCase];
+  shotIndex = index;
+  const shot = item.shots[index];
+  const image = $("#viewer-img");
+  image.src = shot.src;
+  image.alt = t(shot);
+  image.width = shot.width;
+  image.height = shot.height;
+  $("#viewer-cap").textContent = t(shot);
+  $$("#viewer-thumbs button").forEach((b, i) => b.setAttribute("aria-pressed", String(i === index)));
+  if (!reduceMotion && image.animate) image.animate([{ opacity: 0.2 }, { opacity: 1 }], { duration: 260 });
+}
+
+function fillDialog(id, index = 0) {
   const item = cases[id];
-  if (!item) return;
   openCase = id;
-  document.querySelector("#dialog-tag").textContent = t(item.tag);
-  document.querySelector("#dialog-title").textContent = t(item.title);
-  document.querySelector("#dialog-role").textContent = t(item.role);
-  document.querySelector("#dialog-problem").textContent = t(item.problem);
-  document.querySelector("#dialog-decision").textContent = t(item.decision);
-  document.querySelector("#dialog-outcome").textContent = t(item.outcome);
-  document.querySelector("#dialog-tech").textContent = t(item.tech);
-
-  const shots = document.querySelector("#dialog-shots");
-  shots.replaceChildren();
-  item.shots.forEach((shot) => {
-    const figure = document.createElement("figure");
-    const img = document.createElement("img");
-    const caption = document.createElement("figcaption");
-    img.src = shot.src;
-    img.alt = t(shot);
-    img.width = shot.width;
-    img.height = shot.height;
-    img.decoding = "async";
-    caption.textContent = t(shot);
-    figure.append(img, caption);
-    shots.append(figure);
+  ["tag", "title", "role", "problem", "decision", "outcome", "tech"].forEach((key) => {
+    $(`#dialog-${key}`).textContent = t(item[key]);
   });
-  shots.classList.toggle("is-single", item.shots.length === 1);
-
-  const demo = document.querySelector("#dialog-demo");
-  const demoLink = document.querySelector("#dialog-demo-link");
-  demo.hidden = !item.demo;
-  demoLink.href = SIMORGH_DEMO;
-  demoLink.textContent = lang === "en" ? demoLink.dataset.en : demoLink.dataset.fa;
+  const thumbs = $("#viewer-thumbs");
+  thumbs.replaceChildren();
+  thumbs.hidden = item.shots.length < 2;
+  item.shots.forEach((shot, i) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.setAttribute("aria-label", t(shot));
+    const image = new Image(shot.width, shot.height);
+    image.src = shot.src;
+    image.alt = "";
+    button.append(image);
+    button.addEventListener("click", () => showShot(i));
+    thumbs.append(button);
+  });
+  showShot(index);
+  $("#dialog-demo-link").hidden = !item.demo;
+  $("#dialog-count").textContent = `${caseIds.indexOf(id) + 1} / ${caseIds.length}`;
 }
 
+function openCaseDialog(id, trigger) {
+  if (!cases[id]) return;
+  lastTrigger = trigger;
+  fillDialog(id);
+  if (!dialog.open) dialog.showModal();
+  dialog.scrollTop = 0;
+  document.body.classList.add("dialog-open");
+  scheduleSlide();
+}
+
+$$("[data-case]").forEach((button) => button.addEventListener("click", () => openCaseDialog(button.dataset.case, button)));
+$$("[data-step-case]").forEach((button) =>
+  button.addEventListener("click", () => {
+    const i = caseIds.indexOf(openCase) + Number(button.dataset.stepCase);
+    fillDialog(caseIds[(i + caseIds.length) % caseIds.length]);
+    dialog.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+  })
+);
+dialog.addEventListener("click", (event) => {
+  if (event.target === dialog) dialog.close();
+});
+dialog.addEventListener("close", () => {
+  openCase = null;
+  document.body.classList.remove("dialog-open");
+  if (lastTrigger) lastTrigger.focus({ preventScroll: true });
+  lastTrigger = null;
+  scheduleSlide();
+});
+
+/* Menu */
 function syncMenuLabel() {
   const open = menuToggle.getAttribute("aria-expanded") === "true";
-  const english = lang === "en";
-  const label = open
-    ? (english ? menuToggle.dataset.enClose : menuToggle.dataset.faClose)
-    : (english ? menuToggle.dataset.enAria : menuToggle.dataset.faAria);
-  menuToggle.setAttribute("aria-label", label);
+  menuToggle.setAttribute("aria-label", open ? pick("بستن فهرست", "Close menu") : pick("باز کردن فهرست", "Open menu"));
 }
-
 function setMenu(open) {
   mobileNav.hidden = !open;
   menuToggle.setAttribute("aria-expanded", String(open));
   document.body.classList.toggle("menu-open", open);
   syncMenuLabel();
 }
-
-function closeMenu() {
-  setMenu(false);
-}
-
-function openCaseDialog(id, trigger) {
-  if (!cases[id]) return;
-  lastTrigger = trigger || null;
-  fillDialog(id);
-  if (!dialog.open) dialog.showModal();
-  document.body.classList.add("dialog-open");
-}
-
-function assertSafeLinks() {
-  document.querySelectorAll("a[href]").forEach((link) => {
-    const href = link.getAttribute("href");
-    if (!href || href.startsWith("#") || href.startsWith("assets/")) return;
-    if (!ALLOWED_EXTERNAL.has(href)) {
-      link.removeAttribute("href");
-    }
-  });
-}
-
-document.querySelectorAll("[data-case]").forEach((button) => {
-  button.addEventListener("click", () => openCaseDialog(button.dataset.case, button));
-});
-
-dialog.addEventListener("click", (event) => {
-  const rect = dialog.getBoundingClientRect();
-  const inside =
-    event.clientX >= rect.left &&
-    event.clientX <= rect.right &&
-    event.clientY >= rect.top &&
-    event.clientY <= rect.bottom;
-  if (!inside) dialog.close();
-});
-
-dialog.addEventListener("close", () => {
-  openCase = null;
-  document.body.classList.remove("dialog-open");
-  if (lastTrigger) lastTrigger.focus();
-  lastTrigger = null;
-});
-
-menuToggle.addEventListener("click", () => {
-  const open = menuToggle.getAttribute("aria-expanded") === "true";
-  setMenu(!open);
-});
-
-mobileNav.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", closeMenu);
-});
-
+const menuOpen = () => !mobileNav.hidden;
+menuToggle.addEventListener("click", () => setMenu(!menuOpen()));
+$$("a", mobileNav).forEach((link) => link.addEventListener("click", () => setMenu(false)));
 document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
-    closeMenu();
+  if (event.key === "Escape" && menuOpen()) {
+    setMenu(false);
     menuToggle.focus();
   }
 });
-
 document.addEventListener("click", (event) => {
-  if (menuToggle.getAttribute("aria-expanded") !== "true") return;
-  if (mobileNav.contains(event.target) || menuToggle.contains(event.target)) return;
-  closeMenu();
+  if (menuOpen() && !header.contains(event.target)) setMenu(false);
 });
+window.matchMedia("(min-width: 901px)").addEventListener("change", (e) => e.matches && setMenu(false));
+languageToggle.addEventListener("click", () => applyLanguage(pick("en", "fa")));
 
-languageToggle.addEventListener("click", () => {
-  applyLanguage(lang === "fa" ? "en" : "fa");
-});
-
-if ("IntersectionObserver" in window) {
-  const sections = ["services", "work", "method", "about"]
-    .map((id) => document.getElementById(id))
-    .filter(Boolean);
-  const ratios = new Map();
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        ratios.set(entry.target.id, entry.isIntersecting ? entry.intersectionRatio : 0);
-      });
-      let currentId = "";
-      let best = 0;
-      ratios.forEach((ratio, id) => {
-        if (ratio > best) {
-          best = ratio;
-          currentId = id;
-        }
-      });
-      navLinks.forEach((link) => {
-        const current = currentId && link.getAttribute("href") === `#${currentId}`;
-        if (current) link.setAttribute("aria-current", "true");
-        else link.removeAttribute("aria-current");
-      });
-    },
-    { rootMargin: "-30% 0px -55% 0px", threshold: [0.15, 0.4, 0.7] }
-  );
-  sections.forEach((section) => observer.observe(section));
+/* Scroll */
+const progress = $(".scroll-progress span");
+const navLinks = $$('.desktop-nav a, .mobile-nav a[href^="#"]');
+const sections = ["work", "services", "method", "about"].map((id) => document.getElementById(id));
+let ticking = false;
+function updateChrome() {
+  ticking = false;
+  const y = window.scrollY;
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  progress.style.transform = `scaleX(${max > 0 ? Math.min(1, y / max) : 0})`;
+  header.classList.toggle("is-scrolled", y > 12);
+  let current = "";
+  sections.forEach((s) => {
+    if (s.getBoundingClientRect().top < window.innerHeight * 0.4) current = s.id;
+  });
+  navLinks.forEach((link) => {
+    if (link.getAttribute("href") === `#${current}`) link.setAttribute("aria-current", "true");
+    else link.removeAttribute("aria-current");
+  });
 }
+window.addEventListener("scroll", () => {
+  if (!ticking) {
+    ticking = true;
+    requestAnimationFrame(updateChrome);
+  }
+}, { passive: true });
 
-function setupMotion() {
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const progress = document.querySelector(".scroll-progress span");
-  const header = document.querySelector(".site-header");
-
-  const updateChrome = () => {
-    const max = document.documentElement.scrollHeight - window.innerHeight;
-    const ratio = max > 0 ? window.scrollY / max : 0;
-    if (progress) progress.style.transform = `scaleX(${Math.min(1, Math.max(0, ratio))})`;
-    header.classList.toggle("is-scrolled", window.scrollY > 12);
-  };
-  updateChrome();
-  window.addEventListener("scroll", updateChrome, { passive: true });
-
-  if (reduce) return;
-  document.documentElement.classList.add("js-motion");
-  const items = document.querySelectorAll(".reveal");
+function setupObservers() {
   if (!("IntersectionObserver" in window)) {
-    items.forEach((item) => item.classList.add("is-in"));
+    labVisible = true;
+    runLab();
     return;
   }
-  const reveal = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add("is-in");
-        reveal.unobserve(entry.target);
-      });
-    },
-    { threshold: 0.08, rootMargin: "0px 0px -4% 0px" }
-  );
-  items.forEach((item, index) => {
-    item.style.setProperty("--reveal-delay", `${Math.min(index % 4, 3) * 50}ms`);
-    const rect = item.getBoundingClientRect();
-    if (rect.top < window.innerHeight && rect.bottom > 80) item.classList.add("is-in");
-    else reveal.observe(item);
-  });
-  window.setTimeout(() => {
-    items.forEach((item) => {
-      const rect = item.getBoundingClientRect();
-      if (rect.bottom > 0 && rect.top < window.innerHeight) item.classList.add("is-in");
+  new IntersectionObserver(([entry]) => {
+    labVisible = entry.isIntersecting;
+    runLab();
+  }, { threshold: 0.2 }).observe(lab);
+  if (reduceMotion) return;
+  document.documentElement.classList.add("js-motion");
+  const reveal = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-in");
+      reveal.unobserve(entry.target);
     });
-  }, 1800);
-  window.setTimeout(() => {
-    items.forEach((item) => item.classList.add("is-in"));
-  }, 5000);
+  }, { threshold: 0, rootMargin: "0px 0px -6% 0px" });
+  $$(".reveal").forEach((item) => reveal.observe(item));
+}
+
+function assertSafeLinks() {
+  $$("a[href]").forEach((link) => {
+    const href = link.getAttribute("href");
+    if (!href.startsWith("#") && !ALLOWED_EXTERNAL.has(href)) link.removeAttribute("href");
+  });
 }
 
 assertSafeLinks();
 applyLanguage(lang);
-setupMotion();
+updateChrome();
+setPhase(phase);
+setupObservers();

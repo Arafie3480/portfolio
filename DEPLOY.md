@@ -3,6 +3,7 @@
 سایت استاتیک است و روی GitHub Pages با دامنه `devbyamir.com` منتشر می‌شود. منبع حقیقت، ریشه همین پروژه است:
 
 - `index.html`
+- `404.html`
 - `styles.css`
 - `script.js`
 - `assets/`

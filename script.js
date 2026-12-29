@@ -18,21 +18,24 @@ const cases = {
     },
     "shots": [
       {
-        "src": "assets/work/eodlift-home.jpg?v=53",
+        "src": "assets/work/eodlift-home.webp?v=54",
+        "thumb": "assets/work/eodlift-home-sm.webp?v=54",
         "width": 1600,
         "height": 1000,
         "fa": "صفحه اصلی: معرفی خدمات و دو مسیر اصلی",
         "en": "Home: service introduction and two main paths"
       },
       {
-        "src": "assets/work/eodlift-services.jpg?v=53",
+        "src": "assets/work/eodlift-services.webp?v=54",
+        "thumb": "assets/work/eodlift-services-sm.webp?v=54",
         "width": 1600,
         "height": 1000,
         "fa": "صفحه خدمات، از مشاوره تا اخذ استاندارد",
         "en": "Services, from consultation to certification"
       },
       {
-        "src": "assets/work/eodlift-products.jpg?v=53",
+        "src": "assets/work/eodlift-products.webp?v=54",
+        "thumb": "assets/work/eodlift-products-sm.webp?v=54",
         "width": 1600,
         "height": 1000,
         "fa": "صفحه محصولات آسانسور و بالابر",
@@ -75,14 +78,16 @@ const cases = {
     },
     "shots": [
       {
-        "src": "assets/work/institute-home.jpg?v=53",
+        "src": "assets/work/institute-home.webp?v=54",
+        "thumb": "assets/work/institute-home-sm.webp?v=54",
         "width": 1600,
         "height": 1000,
         "fa": "صفحه اصلی و سه مسیر همکاری",
         "en": "Home and the three collaboration paths"
       },
       {
-        "src": "assets/work/institute-path.jpg?v=53",
+        "src": "assets/work/institute-path.webp?v=54",
+        "thumb": "assets/work/institute-path-sm.webp?v=54",
         "width": 1584,
         "height": 520,
         "fa": "صفحه انتخاب مسیر همکاری",
@@ -125,23 +130,26 @@ const cases = {
     },
     "shots": [
       {
-        "src": "assets/work/institute-next-home.jpg?v=53",
+        "src": "assets/work/institute-next-home.webp?v=54",
+        "thumb": "assets/work/institute-next-home-sm.webp?v=54",
         "width": 1440,
         "height": 900,
         "fa": "صفحه اصلی نسخه Next.js",
         "en": "Next.js prototype home"
       },
       {
-        "src": "assets/work/institute-next-path.jpg?v=53",
+        "src": "assets/work/institute-next-path.webp?v=54",
+        "thumb": "assets/work/institute-next-path-sm.webp?v=54",
         "width": 1440,
         "height": 900,
         "fa": "مسیر پنج‌مرحله‌ای همکاری",
         "en": "Five-step collaboration journey"
       },
       {
-        "src": "assets/work/institute-next-mobile.jpg?v=53",
-        "width": 780,
-        "height": 1560,
+        "src": "assets/work/institute-next-mobile.webp?v=54",
+        "thumb": "assets/work/institute-next-mobile-sm.webp?v=54",
+        "width": 600,
+        "height": 1200,
         "fa": "نمای موبایل",
         "en": "Mobile view"
       }
@@ -182,23 +190,26 @@ const cases = {
     },
     "shots": [
       {
-        "src": "assets/work/simorgh-home.jpg?v=53",
+        "src": "assets/work/simorgh-home.webp?v=54",
+        "thumb": "assets/work/simorgh-home-sm.webp?v=54",
         "width": 1584,
         "height": 891,
         "fa": "صفحه اصلی و فرم جست‌وجوی پرواز",
         "en": "Home and flight search"
       },
       {
-        "src": "assets/work/simorgh-destinations.jpg?v=53",
+        "src": "assets/work/simorgh-destinations.webp?v=54",
+        "thumb": "assets/work/simorgh-destinations-sm.webp?v=54",
         "width": 1440,
         "height": 900,
         "fa": "کاروسل مقصدهای محبوب",
         "en": "Popular destinations carousel"
       },
       {
-        "src": "assets/work/simorgh-mobile.jpg?v=53",
-        "width": 780,
-        "height": 1560,
+        "src": "assets/work/simorgh-mobile.webp?v=54",
+        "thumb": "assets/work/simorgh-mobile-sm.webp?v=54",
+        "width": 600,
+        "height": 1200,
         "fa": "نمای موبایل",
         "en": "Mobile view"
       }
@@ -240,7 +251,8 @@ const cases = {
     },
     "shots": [
       {
-        "src": "assets/work/cafe-zero-main.jpg?v=53",
+        "src": "assets/work/cafe-zero-main.webp?v=54",
+        "thumb": "assets/work/cafe-zero-main-sm.webp?v=54",
         "width": 1258,
         "height": 739,
         "fa": "صفحه اصلی صندوق کافه صفر",
@@ -283,28 +295,32 @@ const cases = {
     },
     "shots": [
       {
-        "src": "assets/work/psychology-instructions.jpg?v=53",
+        "src": "assets/work/psychology-instructions.webp?v=54",
+        "thumb": "assets/work/psychology-instructions-sm.webp?v=54",
         "width": 1600,
         "height": 900,
         "fa": "بازسازی صفحه راهنمای آزمایش",
         "en": "Reconstruction of the instruction screen"
       },
       {
-        "src": "assets/work/psychology-fixation.jpg?v=53",
+        "src": "assets/work/psychology-fixation.webp?v=54",
+        "thumb": "assets/work/psychology-fixation-sm.webp?v=54",
         "width": 1600,
         "height": 900,
         "fa": "علامت تمرکز پیش از هر واژه",
         "en": "Fixation mark before each word"
       },
       {
-        "src": "assets/work/psychology-word.jpg?v=53",
+        "src": "assets/work/psychology-word.webp?v=54",
+        "thumb": "assets/work/psychology-word-sm.webp?v=54",
         "width": 1600,
         "height": 900,
         "fa": "یک واژه تمرینی",
         "en": "A practice word"
       },
       {
-        "src": "assets/work/psychology-mask.jpg?v=53",
+        "src": "assets/work/psychology-mask.webp?v=54",
+        "thumb": "assets/work/psychology-mask-sm.webp?v=54",
         "width": 1600,
         "height": 900,
         "fa": "پوشش پس از نمایش واژه",
@@ -344,10 +360,7 @@ const languageToggle = $(".language-toggle");
 const header = $(".site-header");
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-let lang = "fa";
-try {
-  lang = localStorage.getItem("portfolio-lang") === "en" ? "en" : "fa";
-} catch (error) {}
+let lang = document.documentElement.lang === "en" ? "en" : "fa";
 let openCase = null;
 let shotIndex = 0;
 let lastTrigger = null;
@@ -374,28 +387,47 @@ function applyLanguage(next) {
   $$("[data-fa-alt]").forEach((node) => node.setAttribute("alt", pick(node.dataset.faAlt, node.dataset.enAlt)));
   $('meta[property="og:locale"]').setAttribute("content", pick("fa_IR", "en_US"));
 
-  languageToggle.setAttribute("aria-label", pick("Switch to English", "تغییر به فارسی"));
+  $('meta[property="og:locale:alternate"]').setAttribute("content", pick("en_US", "fa_IR"));
+  languageToggle.setAttribute("aria-label", pick("EN, switch to English", "فا، تغییر به فارسی"));
   const label = $("span", languageToggle);
   label.textContent = pick("EN", "فا");
   label.lang = pick("en", "fa");
 
   syncMenuLabel();
+  syncLabToggle();
+  $("#filter-status").textContent = "";
   showSlide(showIndex);
+  root.classList.remove("lang-pending");
   if (openCase) fillDialog(openCase, shotIndex);
 }
 
 /* Hero showcase */
 const showcase = $(".showcase");
 const showcaseMain = $(".showcase-main");
+const showToggle = $(".show-toggle");
+const slides = $$(".slide");
+const thumbs = $$(".thumb");
 let showTimer = null;
 let showAuto = !reduceMotion;
 let showHeld = false;
+let showVisible = true;
+let motionOff = reduceMotion;
+
+function loadSlide(index) {
+  const image = $("img", slides[(index + slides.length) % slides.length]);
+  if (!image.dataset.src) return;
+  image.srcset = image.dataset.srcset;
+  image.src = image.dataset.src;
+  delete image.dataset.src;
+  delete image.dataset.srcset;
+}
 
 function showSlide(index) {
   showIndex = (index + caseIds.length) % caseIds.length;
   const id = caseIds[showIndex];
-  $$(".slide").forEach((slide, i) => slide.classList.toggle("is-active", i === showIndex));
-  $$(".thumb").forEach((thumb, i) => thumb.setAttribute("aria-pressed", String(i === showIndex)));
+  if (showIndex !== 0) loadSlide(showIndex);
+  slides.forEach((slide, i) => slide.classList.toggle("is-active", i === showIndex));
+  thumbs.forEach((thumb, i) => thumb.setAttribute("aria-pressed", String(i === showIndex)));
   showcaseMain.dataset.case = id;
   $("#show-title").textContent = t(cases[id].title);
   $("#show-kind").textContent = t(cases[id].kind);
@@ -404,20 +436,34 @@ function showSlide(index) {
 
 function scheduleSlide() {
   clearTimeout(showTimer);
-  const running = showAuto && !showHeld && !dialog.open;
+  showToggle.classList.toggle("is-paused", !showAuto);
+  showToggle.setAttribute("aria-label", showAuto ? pick("توقف پخش خودکار", "Pause autoplay") : pick("شروع پخش خودکار", "Start autoplay"));
+  document.documentElement.classList.toggle("motion-paused", motionOff);
+  const running = showAuto && !showHeld && showVisible && !dialog.open && !document.hidden;
   showcase.classList.remove("is-playing");
   if (!running) return;
   void showcase.offsetWidth;
   showcase.classList.add("is-playing");
   showTimer = setTimeout(() => showSlide(showIndex + 1), 5000);
+  if (document.readyState === "complete") loadSlide(showIndex + 1);
 }
+window.addEventListener("load", () => showAuto && setTimeout(() => loadSlide(showIndex + 1), 1500));
+document.addEventListener("visibilitychange", scheduleSlide);
 
-$$(".thumb").forEach((thumb, i) =>
-  thumb.addEventListener("click", () => {
-    showAuto = false;
-    showSlide(i);
-  })
-);
+function pickSlide(index) {
+  showAuto = false;
+  showSlide(index);
+}
+thumbs.forEach((thumb, i) => {
+  thumb.addEventListener("click", () => pickSlide(i));
+  thumb.addEventListener("pointerenter", () => loadSlide(i));
+});
+showToggle.addEventListener("click", () => {
+  showAuto = !showAuto;
+  motionOff = !showAuto;
+  showHeld = false;
+  scheduleSlide();
+});
 const hold = (value) => {
   if (showHeld === value) return;
   showHeld = value;
@@ -425,13 +471,45 @@ const hold = (value) => {
 };
 showcase.addEventListener("pointerenter", (e) => e.pointerType === "mouse" && hold(true));
 showcase.addEventListener("pointerleave", (e) => e.pointerType === "mouse" && hold(false));
-showcase.addEventListener("focusin", (e) => e.target.matches(":focus-visible") && hold(true));
+showcase.addEventListener("focusin", (e) => e.target !== showToggle && e.target.matches(":focus-visible") && hold(true));
 showcase.addEventListener("focusout", () => hold(false));
 
+/* Physical direction: swiping toward the inline start moves forward. */
+const forward = () => (lang === "en" ? 1 : -1);
+function onSwipe(node, step) {
+  let x = 0;
+  let y = 0;
+  let swiped = false;
+  let multi = false;
+  node.addEventListener("touchstart", (e) => {
+    multi = e.touches.length > 1 || (window.visualViewport && window.visualViewport.scale > 1.05);
+    x = e.touches[0].clientX;
+    y = e.touches[0].clientY;
+    swiped = false;
+  }, { passive: true });
+  node.addEventListener("touchend", (e) => {
+    const dx = e.changedTouches[0].clientX - x;
+    const dy = e.changedTouches[0].clientY - y;
+    if (multi || Math.abs(dx) < 45 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+    swiped = true;
+    setTimeout(() => (swiped = false), 400);
+    step(dx * forward() < 0 ? 1 : -1);
+  }, { passive: true });
+  node.addEventListener("click", (e) => {
+    if (!swiped) return;
+    swiped = false;
+    e.stopImmediatePropagation();
+  }, true);
+}
+onSwipe(showcaseMain, (d) => pickSlide(showIndex + d));
+
 /* Filters */
+let activeFilter = "all";
 $$("[data-filter]").forEach((button) =>
   button.addEventListener("click", () => {
     const filter = button.dataset.filter;
+    if (filter === activeFilter) return;
+    activeFilter = filter;
     $$("[data-filter]").forEach((b) => b.setAttribute("aria-pressed", String(b === button)));
     $$(".case").forEach((card) => {
       card.hidden = filter !== "all" && card.dataset.cat !== filter;
@@ -442,6 +520,8 @@ $$("[data-filter]").forEach((button) =>
         }
       }
     });
+    const count = $$(".case:not([hidden])").length;
+    $("#filter-status").textContent = pick(`${count} پروژه نمایش داده می‌شود`, `${count} projects shown`);
   })
 );
 
@@ -464,12 +544,16 @@ function setPhase(next) {
   runLab();
 }
 
+function syncLabToggle() {
+  labToggle.classList.toggle("is-paused", !labPlaying);
+  labToggle.setAttribute("aria-label", labPlaying ? pick("توقف نمایش", "Pause demo") : pick("پخش نمایش", "Play demo"));
+}
+
 function runLab() {
   clearTimeout(labTimer);
-  const running = labPlaying && labVisible;
+  const running = labPlaying && labVisible && !dialog.open;
   lab.classList.toggle("is-playing", running);
-  labToggle.classList.toggle("is-paused", !labPlaying);
-  labToggle.setAttribute("aria-pressed", String(!labPlaying));
+  syncLabToggle();
   if (!running) return;
   labTimer = setTimeout(() => {
     const next = (phase + 1) % 4;
@@ -495,6 +579,8 @@ $$(".lab-step").forEach((step, i) =>
 /* Dialog */
 function showShot(index) {
   const item = cases[openCase];
+  const total = item.shots.length;
+  index = (index + total) % total;
   shotIndex = index;
   const shot = item.shots[index];
   const image = $("#viewer-img");
@@ -504,7 +590,13 @@ function showShot(index) {
   image.height = shot.height;
   $("#viewer-cap").textContent = t(shot);
   $$("#viewer-thumbs button").forEach((b, i) => b.setAttribute("aria-pressed", String(i === index)));
+  if (total > 1) new Image().src = item.shots[(index + 1) % total].src;
   if (!reduceMotion && image.animate) image.animate([{ opacity: 0.2 }, { opacity: 1 }], { duration: 260 });
+}
+
+function caseOrder(id) {
+  const visible = $$(".case:not([hidden])").map((card) => card.id.replace("case-", ""));
+  return visible.includes(id) ? visible : caseIds;
 }
 
 function fillDialog(id, index = 0) {
@@ -516,12 +608,13 @@ function fillDialog(id, index = 0) {
   const thumbs = $("#viewer-thumbs");
   thumbs.replaceChildren();
   thumbs.hidden = item.shots.length < 2;
+  $$(".viewer-nav").forEach((b) => (b.hidden = item.shots.length < 2));
   item.shots.forEach((shot, i) => {
     const button = document.createElement("button");
     button.type = "button";
     button.setAttribute("aria-label", t(shot));
     const image = new Image(shot.width, shot.height);
-    image.src = shot.src;
+    image.src = shot.thumb;
     image.alt = "";
     button.append(image);
     button.addEventListener("click", () => showShot(i));
@@ -529,7 +622,8 @@ function fillDialog(id, index = 0) {
   });
   showShot(index);
   $("#dialog-demo-link").hidden = !item.demo;
-  $("#dialog-count").textContent = `${caseIds.indexOf(id) + 1} / ${caseIds.length}`;
+  const order = caseOrder(id);
+  $("#dialog-count").textContent = `${order.indexOf(id) + 1} / ${order.length}`;
 }
 
 function openCaseDialog(id, trigger) {
@@ -540,25 +634,41 @@ function openCaseDialog(id, trigger) {
   dialog.scrollTop = 0;
   document.body.classList.add("dialog-open");
   scheduleSlide();
+  runLab();
 }
 
 $$("[data-case]").forEach((button) => button.addEventListener("click", () => openCaseDialog(button.dataset.case, button)));
 $$("[data-step-case]").forEach((button) =>
   button.addEventListener("click", () => {
-    const i = caseIds.indexOf(openCase) + Number(button.dataset.stepCase);
-    fillDialog(caseIds[(i + caseIds.length) % caseIds.length]);
+    const order = caseOrder(openCase);
+    const i = order.indexOf(openCase) + Number(button.dataset.stepCase);
+    fillDialog(order[(i + order.length) % order.length]);
     dialog.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
   })
 );
+$$("[data-step-shot]").forEach((b) => b.addEventListener("click", () => showShot(shotIndex + Number(b.dataset.stepShot))));
+onSwipe($(".viewer-stage"), (d) => cases[openCase].shots.length > 1 && showShot(shotIndex + d));
+dialog.addEventListener("keydown", (event) => {
+  if (event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+  if (cases[openCase].shots.length < 2) return;
+  event.preventDefault();
+  showShot(shotIndex + (event.key === "ArrowRight" ? 1 : -1) * forward());
+});
+let pressedBackdrop = false;
+dialog.addEventListener("pointerdown", (event) => (pressedBackdrop = event.target === dialog));
 dialog.addEventListener("click", (event) => {
-  if (event.target === dialog) dialog.close();
+  if (pressedBackdrop && event.target === dialog) dialog.close();
+  pressedBackdrop = false;
 });
 dialog.addEventListener("close", () => {
   openCase = null;
   document.body.classList.remove("dialog-open");
-  if (lastTrigger) lastTrigger.focus({ preventScroll: true });
+  const back = lastTrigger && lastTrigger.tabIndex < 0 ? $(".link-btn", lastTrigger.closest(".case")) : lastTrigger;
+  if (back) back.focus({ preventScroll: true });
   lastTrigger = null;
   scheduleSlide();
+  runLab();
 });
 
 /* Menu */
@@ -585,7 +695,21 @@ document.addEventListener("click", (event) => {
   if (menuOpen() && !header.contains(event.target)) setMenu(false);
 });
 window.matchMedia("(min-width: 901px)").addEventListener("change", (e) => e.matches && setMenu(false));
-languageToggle.addEventListener("click", () => applyLanguage(pick("en", "fa")));
+header.addEventListener("focusout", (event) => {
+  if (menuOpen() && event.relatedTarget && !header.contains(event.relatedTarget)) setMenu(false);
+});
+languageToggle.addEventListener("click", () => {
+  const anchor = window.scrollY > 200 && $$("main > section").find((s) => s.getBoundingClientRect().bottom > 120);
+  const before = anchor && anchor.getBoundingClientRect().top;
+  applyLanguage(pick("en", "fa"));
+  const url = new URL(location.href);
+  if (url.searchParams.has("lang")) {
+    url.searchParams.set("lang", lang);
+    history.replaceState(null, "", url);
+  }
+  if (anchor) window.scrollBy({ top: anchor.getBoundingClientRect().top - before, behavior: "instant" });
+  updateChrome();
+});
 
 /* Scroll */
 const progress = $(".scroll-progress span");
@@ -613,6 +737,7 @@ window.addEventListener("scroll", () => {
     requestAnimationFrame(updateChrome);
   }
 }, { passive: true });
+window.addEventListener("resize", updateChrome, { passive: true });
 
 function setupObservers() {
   if (!("IntersectionObserver" in window)) {
@@ -620,6 +745,10 @@ function setupObservers() {
     runLab();
     return;
   }
+  new IntersectionObserver(([entry]) => {
+    showVisible = entry.isIntersecting;
+    scheduleSlide();
+  }).observe(showcase);
   new IntersectionObserver(([entry]) => {
     labVisible = entry.isIntersecting;
     runLab();
